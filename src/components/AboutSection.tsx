@@ -3,7 +3,7 @@ import { Monitor, Radio, Tv, Users, Globe, PlayCircle, Wifi, Cloud, Smartphone, 
 import { useRef } from "react";
 
 const highlights = [
-  { icon: Monitor, label: "EVS Replay Systems", value: "8+" },
+  { icon: Monitor, label: "EVS Replay Systems", value: "+50" },
   { icon: Radio, label: "Live Broadcast", value: "200+" },
   { icon: Tv, label: "Media Playback", value: "50+" },
   { icon: Users, label: "Team Projects", value: "100+" },

@@ -164,7 +164,7 @@ const HeroSection = () => {
               variants={textVariants}
               initial="hidden"
               animate="visible"
-              className="text-xs md:text-sm font-display tracking-wide text-muted-foreground uppercase mb-6"
+              className="text-xs md:text-sm font-display tracking-wide text-silver uppercase mb-6"
             >
               EVS Operator | Replay Specialist | Live Streaming & AV-over-IP Technician
             </motion.p>

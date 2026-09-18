@@ -9,6 +9,7 @@ const videos = [
   { src: withBase("videos/showreel-5.mp4"), caption: "Live Event Coverage" },
   { src: withBase("videos/showreel-6.mp4"), caption: "Behind the Scenes" },
   { src: withBase("videos/attached-video-1.mp4"), caption: "Personal Production Moment" },
+  { src: withBase("videos/20260517_122626.mp4"), caption: "Field Production Highlights" },
 ];
 
 const Sprocket = () => (
