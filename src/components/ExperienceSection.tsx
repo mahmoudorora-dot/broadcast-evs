@@ -21,7 +21,7 @@ const experiences = [
     highlights: ["EVS Systems", "Live Sports", "TV Shows"],
   },
   {
-    company: "AFTCO EGYPT",
+    company: "Vodafone EG",
     role: "Government Relations Specialist (Telecom Infrastructure)",
     period: "August 2012 – August 2020",
     location: "Cairo, Egypt",
