@@ -9,6 +9,11 @@ const experiences = [
     location: "United Arab Emirates",
     description:
       "Operate EVS replay systems during live sports and entertainment broadcasts. Manage live media playback and teleprompter systems for studio and outdoor productions. Operate and configure playback software such as vMix and Resolume Arena. Coordinate with directors and technical teams to ensure smooth, error-free broadcasts.",
+    metrics: [
+      { v: "200+", l: "Live Broadcasts" },
+      { v: "10+", l: "World Events" },
+      { v: "50+", l: "EVS Systems" },
+    ],
     highlights: ["World Snooker Championship", "World 9-Ball Pool Championship", "World Karate Championship", "World Jiu-Jitsu Championship"],
   },
   {
@@ -18,6 +23,11 @@ const experiences = [
     location: "Egypt",
     description:
       "Operated EVS systems for live sports and TV shows. Managed replay sequences, highlights, and video inserts during live transmissions. Supported OB setup and coordination for multiple production projects.",
+    metrics: [
+      { v: "2+", l: "Years Live TV" },
+      { v: "OB", l: "Setup & Strike" },
+      { v: "Multi", l: "Projects" },
+    ],
     highlights: ["EVS Systems", "Live Sports", "TV Shows"],
   },
   {
@@ -27,13 +37,18 @@ const experiences = [
     location: "Cairo, Egypt",
     description:
       "Managed government relations, permits, and regulatory compliance to facilitate telecommunication tower site acquisitions and infrastructure deployment for major telecom operators. Coordinated with local authorities, landowners, and field engineering teams to ensure smooth operational rollout and site readiness.",
+    metrics: [
+      { v: "8", l: "Years Telecom" },
+      { v: "Infra", l: "Deployment" },
+      { v: "Reg.", l: "Compliance" },
+    ],
     highlights: ["Government Relations", "Telecom Infrastructure", "Project Coordination"],
   },
 ];
 
 const ExperienceSection = () => {
   return (
-    <section id="experience" className="py-24 relative overflow-hidden">
+    <section id="experience" aria-label="Professional experience" className="py-24 relative overflow-hidden">
       <div className="absolute inset-0 broadcast-grid opacity-15 pointer-events-none" />
       <div className="container mx-auto px-6 relative">
         <motion.div
@@ -42,6 +57,12 @@ const ExperienceSection = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
+          <div className="flex items-center gap-3 mb-2">
+            <div className="w-2 h-2 rounded-full bg-primary animate-pulse-glow" />
+            <span className="text-xs font-display font-semibold tracking-widest uppercase text-primary">
+              Career History
+            </span>
+          </div>
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-2">
             Professional <span className="text-gradient">Experience</span>
           </h2>
@@ -55,7 +76,7 @@ const ExperienceSection = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.15 }}
-                className="group relative p-6 rounded-lg bg-card border border-border transition-all duration-500 hover:border-primary/50 hover:glow-border hover:-translate-y-1"
+                className="group relative p-6 rounded-xl bg-card border border-border transition-all duration-500 hover:border-primary/50 hover:glow-border hover:-translate-y-1 flex flex-col"
               >
                 {/* Top accent */}
                 <div className="absolute top-0 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -66,9 +87,11 @@ const ExperienceSection = () => {
                   </div>
                   <div>
                     <span className="text-sm font-display font-bold text-primary block leading-tight">
+                      {exp.company}
+                    </span>
+                    <span className="text-[11px] text-muted-foreground leading-tight block">
                       {exp.role}
                     </span>
-                    <span className="text-xs text-muted-foreground">{exp.company}</span>
                   </div>
                 </div>
 
@@ -83,9 +106,19 @@ const ExperienceSection = () => {
                   </span>
                 </div>
 
-                <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                <p className="text-sm text-muted-foreground leading-relaxed mb-5 flex-1">
                   {exp.description}
                 </p>
+
+                {/* Metrics strip */}
+                <div className="grid grid-cols-3 gap-2 mb-4 py-3 border-y border-border/50">
+                  {exp.metrics.map((m, j) => (
+                    <div key={j} className="text-center">
+                      <p className="text-sm font-display font-bold text-primary leading-none">{m.v}</p>
+                      <p className="text-[9px] font-display font-semibold tracking-widest uppercase text-muted-foreground mt-1">{m.l}</p>
+                    </div>
+                  ))}
+                </div>
 
                 <div className="flex flex-wrap gap-2">
                   {exp.highlights.map((tag) => (

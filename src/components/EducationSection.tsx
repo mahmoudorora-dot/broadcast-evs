@@ -4,7 +4,7 @@ import { withBase } from "@/lib/media";
 
 const EducationSection = () => {
   return (
-    <section id="education" className="py-24 relative">
+    <section id="education" aria-label="Education and certifications" className="py-24 relative">
       <div className="absolute inset-0 broadcast-grid opacity-20 pointer-events-none" />
       <div className="container mx-auto px-6 relative">
         <motion.div
@@ -89,7 +89,9 @@ const EducationSection = () => {
             <div className="p-4 rounded-lg bg-card border border-border glow-border max-w-2xl mx-auto">
               <img
                 src={withBase("images/ndi-certificate-correct.png")}
-                alt="NDI Basics Certification"
+                alt="NDI Basics Certification certificate awarded to Mahmoud Orabi by NDI / Vizrt"
+                loading="lazy"
+                decoding="async"
                 className="w-full rounded-lg shadow-lg"
               />
               <p className="text-sm text-muted-foreground mt-3 text-center">

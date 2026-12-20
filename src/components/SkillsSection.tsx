@@ -103,7 +103,7 @@ const CircularMeter = ({ level, icon: Icon, label, delay }: { level: number; ico
 
 const SkillsSection = () => {
   return (
-    <section id="skills" className="py-24 bg-card/50 relative overflow-hidden">
+    <section id="skills" aria-label="Technical skills" className="py-24 bg-card/50 relative overflow-hidden">
       {/* Dashboard-style background */}
       <div className="absolute inset-0 broadcast-grid opacity-10 pointer-events-none" />
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent" />

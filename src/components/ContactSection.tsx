@@ -83,7 +83,7 @@ const socials = [
 
 const ContactSection = () => {
   return (
-    <section id="contact" className="py-24 bg-card/50 relative overflow-hidden">
+    <section id="contact" aria-label="Contact and hire information" className="py-24 bg-card/50 relative overflow-hidden">
       <div className="absolute inset-0 broadcast-grid opacity-10 pointer-events-none" />
       <div className="container mx-auto px-6 relative">
         <motion.div

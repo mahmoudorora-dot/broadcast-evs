@@ -36,7 +36,7 @@ const CountUp = ({ value }: { value: string }) => {
 
 const AboutSection = () => {
   return (
-    <section id="about" className="py-24 relative overflow-hidden">
+    <section id="about" aria-label="About" className="py-24 relative overflow-hidden">
       <div className="absolute inset-0 broadcast-grid opacity-20 pointer-events-none" />
       <div className="container mx-auto px-6 relative">
         <motion.div

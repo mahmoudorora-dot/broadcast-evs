@@ -415,6 +415,8 @@ const FilmStripSlider = () => {
   return (
     <>
       <section 
+        id="gallery"
+        aria-label="Broadcast production gallery"
         className="py-24 relative overflow-hidden"
         onMouseEnter={() => !isMobile && setIsPaused(true)}
         onMouseLeave={() => !isMobile && setIsPaused(false)}
