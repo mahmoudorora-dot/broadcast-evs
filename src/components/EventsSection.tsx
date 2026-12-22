@@ -3,6 +3,34 @@ import { Trophy, MapPin, CalendarDays, ArrowUpRight } from "lucide-react";
 
 const events = [
   {
+    title: "THE SIGNAL – Ajman Media Forum 2026",
+    location: "Ajman",
+    year: "18 – 19 Nov 2026",
+    role: "Teleprompter & CG Operator",
+    outcome: "Teleprompter and on-screen graphics for the main stage.",
+  },
+  {
+    title: "13th Abu Dhabi Strategic Debate (ADSD)",
+    location: "Abu Dhabi",
+    year: "Nov 2026",
+    role: "CG Operator",
+    outcome: "On-screen graphics and visual presentation across two live days.",
+  },
+  {
+    title: "EIOC 2026 – Excellence in Oncology Care",
+    location: "Dubai",
+    year: "2026",
+    role: "Technical Production & Online Meeting Operations",
+    outcome: "Zoom integration, live hall feed, console audio and real-time remote delivery.",
+  },
+  {
+    title: "Libya Live Broadcast Project",
+    location: "Libya",
+    year: "2026",
+    role: "DIT, Broadcast Engineering & EVS Operator",
+    outcome: "DIT for ENG pre-production, flight case setup, then EVS Operator on live shows.",
+  },
+  {
     title: "Sheikh Mansour bin Zayed Agricultural Excellence Award",
     location: "UAE",
     year: "2026",
@@ -96,7 +124,7 @@ const EventsSection = () => {
           </h2>
           <div className="w-16 h-1 bg-primary rounded-full mb-4" />
           <p className="text-muted-foreground text-sm max-w-2xl mb-12">
-            International sports productions delivered with MAP Production — each one live, each one on time.
+            Live events, sports productions and media forums delivered across the region — each one live, each one on time.
           </p>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
@@ -134,7 +162,7 @@ const EventsSection = () => {
                 </p>
 
                 <div className="flex items-center justify-between pt-3 border-t border-border/50">
-                  <div className="flex items-center gap-3 text-[11px] text-muted-foreground">
+                  <div className="flex items-center gap-2.5 text-[11px] text-muted-foreground">
                     <span className="inline-flex items-center gap-1">
                       <MapPin size={11} className="text-primary/60" />
                       {event.location}
