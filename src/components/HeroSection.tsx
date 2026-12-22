@@ -1,5 +1,5 @@
 import { motion, useScroll, useTransform } from "framer-motion";
-import { MapPin, ChevronDown, Play, Radio } from "lucide-react";
+import { MapPin, ChevronDown, Play, Radio, Download } from "lucide-react";
 import { useRef, useState } from "react";
 import { withBase } from "@/lib/media";
 
@@ -207,6 +207,14 @@ const HeroSection = () => {
                   className="px-8 py-3.5 rounded-md border border-silver/30 text-silver font-display font-semibold tracking-wide text-sm uppercase transition-all hover:bg-secondary hover:border-primary/50 hover:text-foreground"
                 >
                   What I Deliver
+                </a>
+                <a
+                  href={withBase("Mahmoud_Orabi_CV.pdf")}
+                  download="Mahmoud_Orabi_CV.pdf"
+                  className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-md border border-primary/50 text-primary font-display font-semibold tracking-wide text-sm uppercase transition-all hover:bg-primary/10 hover:border-primary hover:text-foreground"
+                >
+                  <Download size={16} />
+                  Download CV
                 </a>
                 <a
                   href="#contact"
