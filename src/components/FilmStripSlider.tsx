@@ -4,6 +4,8 @@ import { X, ZoomIn, AlertTriangle, ChevronLeft, ChevronRight, Play, Pause } from
 import { withBase } from "@/lib/media";
 
 const photos = [
+  { src: withBase("images/gallery-event-1.jpg"), caption: "Live Event Crew", subtitle: "Control desk operations at a live conference" },
+  { src: withBase("images/gallery-event-2.jpg"), caption: "Vision Mixer", subtitle: "Switching live content from the production desk" },
   { src: withBase("images/gallery-on-air.jpeg"), caption: "On Air – Live Broadcast", subtitle: "Professional broadcast studio environment" },
   { src: withBase("images/gallery-control-room.jpeg"), caption: "Broadcast Control Room", subtitle: "Advanced production control systems" },
   { src: withBase("images/gallery-evs-operator.jpeg"), caption: "EVS Operation", subtitle: "Live replay and slow-motion systems" },

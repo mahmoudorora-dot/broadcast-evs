@@ -4,6 +4,8 @@ import { useState } from "react";
 import { withBase } from "@/lib/media";
 
 const workPhotos = [
+  { src: withBase("images/gallery-event-1.jpg"), caption: "Live Event Crew – Control Desk" },
+  { src: withBase("images/gallery-event-2.jpg"), caption: "Vision Mixer – Live Event Operations" },
   { src: withBase("images/gallery-on-air.jpeg"), caption: "On Air – Live Broadcast Studio" },
   { src: withBase("images/gallery-control-room.jpeg"), caption: "Broadcast Control Room" },
   { src: withBase("images/gallery-evs-operator.jpeg"), caption: "EVS Operation – Live Production" },
