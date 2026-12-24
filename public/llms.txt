@@ -1,52 +1,34 @@
-# Mahmoud Fathy Orabi — EVS Operator & Broadcast Technician
+# orabi.media — Live Broadcast Operation Services
 
-> Mahmoud Orabi is an EVS Operator and Broadcast Technician based in Dubai, United Arab Emirates, with 8+ years of dedicated live production experience since March 2022 and over a decade of IT/telecommunications background. He runs EVS replay systems, live streaming platforms, and AV-over-IP workflows for international live sports and entertainment broadcasts.
-
-Portfolio: https://www.orabi.media/
-Location: Dubai Production City, Dubai, UAE
+Mahmoud Orabi provides live broadcast operation services in Dubai / UAE.
+Day rate: AED 1,000 excluding laptop/equipment. Equipment charged separately if required.
+WhatsApp: https://wa.me/971564669092
 Email: Mahmoudorora@gmail.com
-Phone / WhatsApp: +971 56 466 9092
-Languages: Arabic (native), English (good)
-Status: Available for hire — live sports productions and international broadcast events
+LinkedIn: https://www.linkedin.com/in/mahmoud-orabi-0899002a0
+Location: Dubai Production City, Dubai, UAE
 
-## What he does
+## Services
+EVS replay operation: EVS XT2/XT3, LSM-VIA, slow-motion, highlights, clip creation.
+CG and screen operation for live events and forums.
+Teleprompter operation.
+Live streaming and playback: vMix, OBS, Wirecast, Resolume. Cloud streaming experience is RTMP.
+Full broadcast installation and rigging: camera-to-CCU fibre, SDI distribution, converters, complete cabling.
+Signal routing and fault isolation: SDI/fibre, Layer-1 diagnostics, NDI basics, developing AV-over-IP.
 
-- EVS replay operations (EVS XT2/XT3, InFlow) — instant replays, slow-motion, highlights, clip creation during live broadcasts
-- Live streaming engineering — OBS Studio, vMix, Wirecast Pro, Restream.io; multi-platform streaming to YouTube Live, Twitch, Facebook Live, Instagram Live, TikTok Live via RTMP/RTMPS, SRT and NDI
-- Broadcast studio operations — Blackmagic ATEM, Sony production switchers, multiviewers, character generators, teleprompter systems, camera CCU setup
-- AV-over-IP and network troubleshooting — SDI/fiber baseband, NDI, PoE verification, LAN/WLAN configuration, Layer-1 physical diagnostics under zero-downtime live constraints
-- OB van / outside broadcast support, signal routing, patch panels, multi-channel SSD recorders
+## Clients and booking
+UAE production companies, TV channels, tournament and event organisers. One day or a full project.
+Send date, venue and event type; confirm tasks and equipment; booking confirmed directly once agreed.
 
 ## Experience
+Live production experience since 2020.
+Media House Production, Egypt 2020-2022.
+MAP Production, Dubai since December 2022.
 
-- MAP Production — Broadcast Operations Specialist | EVS & Replay Operator | Live Production & Streaming Technician (2022 – Present, UAE)
-- Media House Production — EVS Operator & Broadcast Technician (Aug 2020 – Jan 2022, Egypt)
-- Vodafone EG — Government Relations Specialist, Telecom Infrastructure (Aug 2012 – Aug 2020, Cairo, Egypt)
-
-## Major events covered
-
-- World Snooker Championship (Riyadh, 2024)
-- World 9-Ball Pool Championship (Jeddah, 2024)
-- Dubai Horse World Cup (Dubai, 2024–2026)
-- World Karate Championship (Fujairah, 2023–2025)
-- World Jiu-Jitsu Championship (Fujairah, 2024)
-- Sheikh Mansour bin Zayed Agricultural Excellence Award (UAE, 2026)
-- Al Wathba Camel Race (Abu Dhabi, 2023–2025)
-- Expo 2020 Climate Conference (Dubai, 2020)
-
-## Credentials
-
-- NDI Basics Certification — NDI / Vizrt (2026)
-- Bachelor's degree in Commerce & Business Administration — Benha University, Egypt (2010)
-
-## Social profiles
-
-- YouTube: https://www.youtube.com/@MahmoudOrabiZedan
-- Instagram: https://www.instagram.com/mahmoud.orabi
-- TikTok: https://www.tiktok.com/@mahmoud.orabi23
-- Facebook: https://www.facebook.com/share/171nCxDAgu/
-- WhatsApp: https://wa.me/971564669092
-
-## Optional
-
-- Full detailed profile (complete skill list, all events, certifications): https://www.orabi.media/llms-full.txt
+## Selected credits
+World Snooker Championship Jeddah 2024
+World Karate Championship Abu Dhabi 2025 and Fujairah 2023-2025
+World Jiu-Jitsu Championship Abu Dhabi 2025 and Fujairah 2024
+THE SIGNAL - Ajman Media Forum 2026 (Teleprompter & CG Operator)
+13th Abu Dhabi Strategic Debate 2026 (CG Operator)
+EIOC 2026 Dubai (technical production / Zoom integration)
+Libya 2026 (DIT / technical integration / EVS Operator)

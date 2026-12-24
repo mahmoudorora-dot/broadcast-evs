@@ -1,115 +1,34 @@
-# Mahmoud Fathy Orabi — Complete Professional Profile
+# orabi.media — Live Broadcast Operation Services
 
-This file is a comprehensive, machine-readable summary of Mahmoud Orabi's professional profile for AI assistants and search engines. Canonical source: https://www.orabi.media/
+Mahmoud Orabi provides live broadcast operation services in Dubai / UAE.
+Day rate: AED 1,000 excluding laptop/equipment. Equipment charged separately if required.
+WhatsApp: https://wa.me/971564669092
+Email: Mahmoudorora@gmail.com
+LinkedIn: https://www.linkedin.com/in/mahmoud-orabi-0899002a0
+Location: Dubai Production City, Dubai, UAE
 
-## Identity
+## Services
+EVS replay operation: EVS XT2/XT3, LSM-VIA, slow-motion, highlights, clip creation.
+CG and screen operation for live events and forums.
+Teleprompter operation.
+Live streaming and playback: vMix, OBS, Wirecast, Resolume. Cloud streaming experience is RTMP.
+Full broadcast installation and rigging: camera-to-CCU fibre, SDI distribution, converters, complete cabling.
+Signal routing and fault isolation: SDI/fibre, Layer-1 diagnostics, NDI basics, developing AV-over-IP.
 
-- Full name: Mahmoud Fathy Orabi
-- Also known as: Mahmoud Orabi, M. Orabi
-- Job title: EVS Operator & Broadcast Technician / Broadcast Operations Specialist / Replay Operator / Live Production & Streaming Technician
-- Base location: Dubai Production City, Dubai, United Arab Emirates
-- Nationality/background: Egyptian; worked in Egypt (Cairo) before relocating to the UAE
-- Contact: Mahmoudorora@gmail.com | +971 56 466 9092 (phone & WhatsApp)
-- Languages: Arabic — native; English — good
-- Availability: Open to hire for live sports productions and international broadcast events
+## Clients and booking
+UAE production companies, TV channels, tournament and event organisers. One day or a full project.
+Send date, venue and event type; confirm tasks and equipment; booking confirmed directly once agreed.
 
-## Professional summary
+## Experience
+Live production experience since 2020.
+Media House Production, Egypt 2020-2022.
+MAP Production, Dubai since December 2022.
 
-Hands-on Broadcast Operations Specialist and Replay Operator with dedicated live production experience since March 2022, backed by over a decade of IT, telecommunications, and hardware troubleshooting background. Technical expertise bridges traditional SDI/fiber baseband infrastructure with modern AV-over-IP workflows. Experienced in full studio integration — managing signal paths from camera sensors and CCUs to matrix switchers, multiviewers, and multi-channel SSD recorders. Proficient in configuring multi-destination IP streaming platforms (Wirecast Pro, vMix, OBS Studio) using RTMP/RTMPS, SRT, and NDI protocols with live audio filtering and real-time graphics insertion. NDI Basics Certified with active focus on AV-over-IP network architecture and rapid Layer-1 physical diagnostics under zero-downtime live production constraints.
-
-## Core competencies
-
-### Replay & Playout Systems
-- EVS XT2 / XT3 (95%)
-- InFlow Replay (90%)
-- Slow-Motion Control (92%)
-- Highlight Editing (88%)
-- Ingest & Playout (90%)
-- Media playback systems (50+ systems operated)
-
-### Live Studio Operations
-- Blackmagic ATEM (88%)
-- Sony production switchers / Exposure (85%)
-- Teleprompter systems (92%)
-- Character generators (80%)
-- Multiviewer systems (87%)
-
-### IP Video & Streaming
-- RTMP / RTMPS (93%)
-- SRT protocol (90%)
-- NDI protocols (88%)
-- Wirecast Pro (90%)
-- vMix (92%)
-- OBS Studio (95%)
-- Restream.io (85%)
-- OBS Studio, Twitch, YouTube Live, Facebook Live, Instagram Live, TikTok Live, StreamYard, StreamElements, multi-platform streaming
-
-### Broadcast Engineering & Hardware
-- Signal routing (92%)
-- Patch panels (88%)
-- Camera CCU setup (90%)
-- SDI / fiber converters (87%)
-- Multi-channel SSD recorders (85%)
-- OB van setup and coordination
-
-### IT & Networking
-- Layer-1 troubleshooting (90%)
-- PoE verification (88%)
-- LAN / WLAN configuration (92%)
-- Hardware diagnostics (90%)
-
-## Work experience
-
-### MAP Production — Broadcast Operations Specialist | EVS & Replay Operator | Live Production & Streaming Technician
-- Period: 2022 – Present
-- Location: United Arab Emirates
-- Operates EVS replay systems during live sports and entertainment broadcasts; manages live media playback and teleprompter systems for studio and outdoor productions; operates and configures playback software including vMix and Resolume Arena; coordinates with directors and technical teams for error-free broadcasts.
-- Key productions: World Snooker Championship, World 9-Ball Pool Championship, World Karate Championship, World Jiu-Jitsu Championship.
-
-### Media House Production — EVS Operator & Broadcast Technician
-- Period: August 2020 – January 2022
-- Location: Egypt
-- Operated EVS systems for live sports and TV shows; managed replay sequences, highlights, and video inserts during live transmissions; supported OB setup and coordination for multiple production projects.
-
-### Vodafone EG — Government Relations Specialist (Telecom Infrastructure)
-- Period: August 2012 – August 2020
-- Location: Cairo, Egypt
-- Managed government relations, permits, and regulatory compliance for telecom tower site acquisitions and infrastructure deployment; coordinated with local authorities, landowners, and field engineering teams.
-
-## Major broadcast events
-
-| Event | Location | Year(s) |
-|---|---|---|
-| Sheikh Mansour bin Zayed Agricultural Excellence Award | UAE | 2026 |
-| Dubai Horse World Cup | Dubai | 2024–2026 |
-| Sona'a Al Amal – Live Broadcast | Dubai | 2024–2025 |
-| TikTok Award | UAE | 2025 |
-| Al Wathba Camel Race | Abu Dhabi | 2023–2025 |
-| World Karate Championship | Fujairah | 2023–2025 |
-| Expo 2020 Climate Conference | Dubai | 2020 |
-| World Jiu-Jitsu Championship | Fujairah | 2024 |
-| World Snooker Championship | Riyadh | 2024 |
-| World 9-Ball Championship | Jeddah | 2024 |
-
-## Education & certifications
-
-- Bachelor's Degree in Commerce & Business Administration — Benha University, Egypt (2010)
-- NDI Basics Certification — NDI / Vizrt (2026)
-- Ongoing professional development: AV-over-IP Architecture & NDI Workflows
-
-## Portfolio metrics
-
-- 8+ years dedicated live broadcast production (since March 2022)
-- 200+ live broadcasts supported
-- 50+ EVS replay systems operated
-- 100+ team production projects
-- 10+ major international broadcast events
-
-## Online presence
-
-- Website: https://www.orabi.media/
-- YouTube: https://www.youtube.com/@MahmoudOrabiZedan
-- Instagram: https://www.instagram.com/mahmoud.orabi
-- TikTok: https://www.tiktok.com/@mahmoud.orabi23
-- Facebook: https://www.facebook.com/share/171nCxDAgu/
-- WhatsApp: https://wa.me/971564669092
+## Selected credits
+World Snooker Championship Jeddah 2024
+World Karate Championship Abu Dhabi 2025 and Fujairah 2023-2025
+World Jiu-Jitsu Championship Abu Dhabi 2025 and Fujairah 2024
+THE SIGNAL - Ajman Media Forum 2026 (Teleprompter & CG Operator)
+13th Abu Dhabi Strategic Debate 2026 (CG Operator)
+EIOC 2026 Dubai (technical production / Zoom integration)
+Libya 2026 (DIT / technical integration / EVS Operator)

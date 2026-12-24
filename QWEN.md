@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**Broadcast EVS** is a professional portfolio website for Mahmoud Fathy Orabi, an EVS Operator and Broadcast Technician with 8+ years of experience in live sports production, EVS replay systems, and outside broadcast operations in the UAE.
+**Broadcast EVS** is a professional portfolio website for Mahmoud Fathy Orabi, an EVS Operator and Broadcast Technician with live production experience since 2020 in live sports production, EVS replay systems, and outside broadcast operations in the UAE.
 
 ### Tech Stack
 

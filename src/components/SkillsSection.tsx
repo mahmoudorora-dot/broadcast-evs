@@ -27,8 +27,7 @@ const categories = [
     title: "IP Video & Streaming",
     skills: [
       { label: "RTMP / RTMPS", icon: Globe, level: 93 },
-      { label: "SRT Protocol", icon: Wifi, level: 90 },
-      { label: "NDI Protocols", icon: Cloud, level: 88 },
+      { label: "NDI Basics", icon: Cloud, level: 88 },
       { label: "Wirecast Pro", icon: Video, level: 90 },
       { label: "vMix", icon: Tv, level: 92 },
       { label: "OBS Studio", icon: PlayCircle, level: 95 },
@@ -36,7 +35,7 @@ const categories = [
     ],
   },
   {
-    title: "Broadcast Engineering",
+    title: "Broadcast Installation",
     skills: [
       { label: "Signal Routing", icon: Cable, level: 92 },
       { label: "Patch Panels", icon: Settings, level: 88 },
