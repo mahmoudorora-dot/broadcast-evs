@@ -11,8 +11,8 @@ Location: Dubai Production City, Dubai, UAE
 EVS replay operation: EVS XT2/XT3, LSM-VIA, slow-motion, highlights, clip creation.
 CG and screen operation for live events and forums.
 Teleprompter operation.
-Full streaming setup for individuals and companies: TikTok LIVE and OBS setup tailored to devices, internet speed and cameras; OBS scenes/sources, camera/mic/lighting guidance, bitrate vs connection, multi-platform. Remote, on-site or home visit across UAE; by quotation after assessment depending on location/scope, agreed per case, no explicit price listed. No guarantee of views or growth.
-Streaming training for creators in Arabic and English (remote UAE/Saudi, or home visits inside UAE; by quotation after assessment, agreed per case): OBS, TikTok LIVE and streaming tools, initial settings, running your stream. Package by quotation; no guarantee of views or growth.
+Full streaming setup for individuals and companies: TikTok LIVE and OBS setup tailored to devices, internet speed and cameras; OBS scenes/sources, camera/mic/lighting guidance, bitrate vs connection, multi-platform. Starting prices: Quick remote fix from AED 300; Full Streaming Setup remote from AED 900; Setup + Training + Follow-up from AED 1,500. Remote, on-site or home visit across UAE; home visits and company setups by quotation. Final price after assessment of devices/internet/cameras/platforms. No guarantee of views or growth.
+Streaming training for creators in Arabic and English (remote UAE/Saudi, or home visits inside UAE by quotation; training session from AED 400, final price after assessment): OBS, TikTok LIVE and streaming tools, initial settings, running your stream. Package by quotation; no guarantee of views or growth.
 Live streaming and playback: vMix, OBS, Wirecast, Resolume. Cloud streaming experience is RTMP.
 Full broadcast installation and rigging: camera-to-CCU fibre, SDI distribution, converters, complete cabling.
 Signal routing and fault isolation: SDI/fibre, Layer-1 diagnostics, NDI basics, developing AV-over-IP.
