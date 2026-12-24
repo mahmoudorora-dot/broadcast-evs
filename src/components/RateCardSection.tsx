@@ -4,7 +4,7 @@ import SectionHeading from "./SectionHeading";
 const RateCardSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) => (
   <section id="rates" aria-label="Rate card by position" className="section-space bg-card/50 border-y border-border">
     <div className="site-container">
-      <SectionHeading number="02" label="Rate card" title="Rates by position." description="Indicative day rates in AED. The final quote depends on the position, hours, location and equipment — equipment is charged separately." />
+      <SectionHeading number="02" label="Rate card" title="Rates by position." description="Indicative day rates in AED; full streaming setup packages are quoted after assessing your devices, internet and cameras. The final quote depends on the position, hours, location and equipment — equipment is charged separately." />
       <div className="border border-border rounded-sm overflow-hidden">
         {services.map((service, i) => <a key={service.id} href="#booking" onClick={() => onSelect(service.id)} className={`grid grid-cols-[1fr_auto] sm:grid-cols-[3rem_1fr_auto_2rem] items-center gap-3 sm:gap-5 px-5 sm:px-7 py-5 hover:bg-primary/5 transition-colors ${i > 0 ? "border-t border-border" : ""}`}>
           <span className="hidden sm:block font-mono text-xs text-muted-foreground">0{i + 1}</span>
@@ -13,7 +13,7 @@ const RateCardSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
           <ArrowUpRight size={17} className="hidden sm:block text-primary" />
         </a>)}
         <div className="grid grid-cols-[1fr_auto] sm:grid-cols-[3rem_1fr_auto_2rem] items-center gap-3 sm:gap-5 px-5 sm:px-7 py-5 border-t border-border bg-background/40">
-          <span className="hidden sm:block font-mono text-xs text-muted-foreground">09</span>
+          <span className="hidden sm:block font-mono text-xs text-muted-foreground">{String(services.length + 1).padStart(2, "0")}</span>
           <span className="font-display text-lg sm:text-2xl">Full project / multi-day production</span>
           <span className="font-display text-base sm:text-xl text-primary whitespace-nowrap">By quotation</span>
           <span className="hidden sm:block" />

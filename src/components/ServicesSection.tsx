@@ -4,7 +4,7 @@ import { withBase } from "@/lib/media";
 import SectionHeading from "./SectionHeading";
 const ServicesSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) => (
   <section id="services" aria-label="Broadcast operation services" className="section-space site-container">
-    <SectionHeading number="01" label="Operation services" title="Positions you can book." description="Hands-on operation for the production desk, the stage and the signal chain — plus equipment and crew sourcing for full productions. Choose the position your next show needs." />
+    <SectionHeading number="01" label="Operation services" title="Positions you can book." description="Hands-on operation for the production desk, the stage and the signal chain — plus full TikTok LIVE / OBS streaming setup for creators and companies, and equipment and crew sourcing for full productions. Choose the position your next show needs." />
     <div className="grid md:grid-cols-2 gap-5">
       {services.map((service, i) => <article key={service.id} className="group border border-border rounded-sm overflow-hidden bg-card/50 hover:border-primary/50 transition-colors flex flex-col">
         <div className="relative h-64 sm:h-80 overflow-hidden">
