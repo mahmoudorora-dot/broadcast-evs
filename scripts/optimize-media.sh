@@ -7,6 +7,13 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+if ! command -v ffmpeg >/dev/null 2>&1; then
+  # GitHub Actions runners may not ship ffmpeg; install it there.
+  if command -v apt-get >/dev/null 2>&1; then
+    echo "ffmpeg not found, installing via apt-get..."
+    sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+  fi
+fi
 command -v ffmpeg >/dev/null 2>&1 || { echo "ffmpeg is required to optimize media" >&2; exit 1; }
 
 mkdir -p public/videos-optimized public/images/posters
