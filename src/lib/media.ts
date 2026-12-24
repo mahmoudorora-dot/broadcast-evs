@@ -6,9 +6,11 @@
  * @returns The absolute path from the site root (e.g., "/videos/showreel-6.mp4")
  */
 export const withBase = (path: string): string => {
-  // Clean the path to ensure no leading slashes
+  // Clean the path to ensure no leading slashes, then prefix Vite's base
+  // ("/" on the custom domain) so assets also resolve under a sub-path.
   const cleanPath = path.replace(/^\/+/, "");
-  return `/${cleanPath}`;
+  const base = import.meta.env.BASE_URL || "/";
+  return `${base.endsWith("/") ? base : `${base}/`}${cleanPath}`;
 };
 
 /**

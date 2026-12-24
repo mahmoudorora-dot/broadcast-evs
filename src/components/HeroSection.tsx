@@ -5,10 +5,18 @@ import { RATE_NOTE, WHATSAPP_URL } from "@/lib/booking";
 
 const HeroSection = () => {
   const [videoFailed, setVideoFailed] = useState(false);
+  // Respect reduced-motion and data-saver: show the poster frame instead of
+  // autoplaying/downloading the background video.
+  const [stillOnly] = useState(
+    () =>
+      typeof window !== "undefined" &&
+      (window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+        Boolean((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData)),
+  );
   return (
     <section id="home" aria-label="Live broadcast services introduction" className="relative overflow-hidden border-b border-border min-h-[100svh] flex items-end">
       <div className="absolute inset-0">
-        {videoFailed ? <img src={withBase("images/gallery-stadium.jpg")} alt="Live broadcast production" className="h-full w-full object-cover" /> : <video src={withBase("videos/hero-bg.mp4")} poster={withBase("images/gallery-stadium.jpg")} autoPlay muted loop playsInline preload="metadata" aria-hidden="true" onError={() => setVideoFailed(true)} className="h-full w-full object-cover" />}
+        {videoFailed || stillOnly ? <img src={withBase("images/posters/hero-bg.jpg")} alt="Live broadcast production control room" className="h-full w-full object-cover" /> : <video src={withBase("videos-optimized/hero-bg.mp4")} poster={withBase("images/posters/hero-bg.jpg")} autoPlay muted loop playsInline preload="auto" aria-hidden="true" tabIndex={-1} onError={() => setVideoFailed(true)} className="h-full w-full object-cover" />}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent" />
       </div>
