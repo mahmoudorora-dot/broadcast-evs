@@ -32,3 +32,6 @@ THE SIGNAL - Ajman Media Forum 2026 (Teleprompter & CG Operator)
 13th Abu Dhabi Strategic Debate 2026 (CG Operator)
 EIOC 2026 Dubai (technical production / Zoom integration)
 Libya 2026 (DIT / technical integration / EVS Operator)
+
+## Insights
+Practical broadcast articles (EVS operation, NDI vs SDI, AV-over-IP, CG/teleprompter, live-event lessons): https://www.orabi.media/insights
