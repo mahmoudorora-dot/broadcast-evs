@@ -15,7 +15,7 @@ const ServicesSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
         </div>
         <div className="p-6 sm:p-7 flex flex-col flex-1">
           <h3 className="font-display text-2xl sm:text-3xl leading-tight">{service.title}</h3>
-          <p className="mt-3 text-sm text-muted-foreground leading-relaxed flex-1">{service.description}</p>
+          <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{service.description}</p>{"descriptionAr" in service && service.descriptionAr && <p lang="ar" dir="rtl" className="mt-3 text-sm text-muted-foreground leading-relaxed text-right flex-1">{service.descriptionAr}</p>}
           <div className="mt-5 flex flex-wrap gap-2">{service.tags.map(tag => <span key={tag} className="text-[10px] border border-border px-2 py-1 text-silver rounded-sm">{tag}</span>)}</div>
           <a href="#booking" onClick={() => onSelect(service.id)} className="mt-7 pt-4 border-t border-border flex justify-between items-center text-sm hover:text-primary">Enquire about this position <ArrowUpRight size={17} className="text-primary" /></a>
         </div>

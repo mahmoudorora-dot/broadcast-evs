@@ -9,6 +9,7 @@ interface SeoOptions {
   image?: string;
   type?: "website" | "article";
   jsonLd?: Record<string, unknown>;
+  alternates?: { lang: string; path: string }[];
 }
 
 function setMeta(selector: string, attr: string, value: string) {
@@ -23,7 +24,7 @@ function setMeta(selector: string, attr: string, value: string) {
 }
 
 /** Updates title/meta/OG/canonical/JSON-LD for SPA routes (Insights, articles). */
-export function useSeo({ title, description, path, image, type = "website", jsonLd }: SeoOptions) {
+export function useSeo({ title, description, path, image, type = "website", jsonLd, alternates }: SeoOptions) {
   useEffect(() => {
     const url = `${SITE_URL}${path}`;
     const imageUrl = image ? `${SITE_URL}/${image.replace(/^\/+/, "")}` : `${SITE_URL}/images/hero-background.jpg`;
@@ -44,6 +45,15 @@ export function useSeo({ title, description, path, image, type = "website", json
       document.head.appendChild(canonical);
     }
     canonical.href = url;
+    document.head.querySelectorAll('link[data-hreflang]').forEach((el) => el.remove());
+    (alternates ?? []).forEach((alt) => {
+      const link = document.createElement("link");
+      link.rel = "alternate";
+      link.hreflang = alt.lang;
+      link.href = `${SITE_URL}${alt.path}`;
+      link.dataset.hreflang = "true";
+      document.head.appendChild(link);
+    });
     let script: HTMLScriptElement | null = null;
     if (jsonLd) {
       script = document.createElement("script");
@@ -55,5 +65,5 @@ export function useSeo({ title, description, path, image, type = "website", json
     return () => {
       script?.remove();
     };
-  }, [title, description, path, image, type, JSON.stringify(jsonLd ?? null)]);
+  }, [title, description, path, image, type, JSON.stringify(jsonLd ?? null), JSON.stringify(alternates ?? null)]);
 }

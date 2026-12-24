@@ -29,6 +29,7 @@ const Article = () => {
     path: `/insights/${slug ?? ""}`,
     image: article?.image,
     type: "article",
+    alternates: article?.alternateSlug ? [{ lang: article.lang === "ar" ? "en" : "ar", path: `/insights/${article.alternateSlug}` }, { lang: article.lang ?? "en", path: `/insights/${article.slug}` }] : undefined,
     jsonLd: article
       ? {
           "@context": "https://schema.org",
@@ -52,11 +53,12 @@ const Article = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       <main className="pt-20">
-        <article className="section-space site-container max-w-3xl">
+        <article lang={article?.lang ?? "en"} dir={article?.lang === "ar" ? "rtl" : "ltr"} className="section-space site-container max-w-3xl">
           <Link to="/insights" className="inline-flex gap-2 items-center text-sm text-primary">
             <ArrowLeft size={16} /> All Insights
           </Link>
           {pillar && <p className="section-label mt-8 !mb-2">{pillar.label}</p>}
+          {article?.alternateSlug && <Link to={`/insights/${article.alternateSlug}`} className="inline-flex gap-2 items-center mt-2 text-sm text-primary">{article.lang === "ar" ? "Read in English" : "اقرأ بالعربية"} <ArrowUpRight size={15} /></Link>}
           <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08]">{heading}</h1>
           {article && (
             <p className="mt-4 text-sm text-muted-foreground">
