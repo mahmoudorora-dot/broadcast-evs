@@ -3,16 +3,17 @@ import { z } from "zod";
 export const WHATSAPP_URL = "https://wa.me/971564669092";
 export const EMAIL = "Mahmoudorora@gmail.com";
 export const LINKEDIN_URL = "https://www.linkedin.com/in/mahmoud-orabi-0899002a0";
-export const DAY_RATE = 1000;
-export const RATE_LABEL = "AED 1,000 / day";
-export const RATE_NOTE = "Excluding laptop/equipment. Equipment charged separately if required.";
+export const RATE_LABEL = "Rates by position";
+export const RATE_NOTE = "Indicative day rates. Final quote depends on position, hours, location and equipment. Equipment is charged separately.";
 export const services = [
-  { id: "evs", title: "EVS replay operation", description: "Frame-accurate replay for live sports. Slow-motion, highlights and clip creation on EVS XT2/XT3 and LSM-VIA.", tags: ["EVS XT2 / XT3", "LSM-VIA", "Highlights"] },
-  { id: "cg", title: "CG and screen operation", description: "On-screen graphics and presentation screen operation for live events, conferences and forums.", tags: ["On-screen graphics", "Presentation screens"] },
-  { id: "teleprompter", title: "Teleprompter operation", description: "Script preparation, cueing and paced scrolling, working with presenters and the production team throughout the show.", tags: ["Presenter support", "Live cueing"] },
-  { id: "streaming", title: "Live streaming and playback", description: "Live streaming over RTMP and reliable media playback, using vMix, OBS, Wirecast and Resolume.", tags: ["vMix / OBS", "Wirecast", "Resolume", "RTMP"] },
-  { id: "rigging", title: "Full broadcast installation and rigging", description: "Camera-to-CCU fibre runs, SDI distribution, converters and complete cabling for major events and world championships.", tags: ["Camera-to-CCU", "SDI / fibre", "Complete cabling"] },
-  { id: "routing", title: "Signal routing and fault isolation", description: "SDI/fibre routing and Layer-1 diagnostics to isolate signal faults. NDI basics, with developing AV-over-IP capability.", tags: ["Signal routing", "Layer-1 diagnostics", "NDI basics"] },
+  { id: "evs", title: "EVS Replay Operator", rate: "AED 1,200–1,500 / day", description: "Frame-accurate replay for live sports. Slow-motion, highlights and clip creation on EVS XT2/XT3 and LSM-VIA.", tags: ["EVS XT2 / XT3", "LSM-VIA", "Highlights"], image: "images/gallery-evs-operator.jpeg" },
+  { id: "streaming", title: "Live Streaming Operator", rate: "AED 1,000–1,300 / day", description: "Live streaming over RTMP and reliable media playback, using vMix, OBS, Wirecast and Resolume.", tags: ["vMix / OBS", "Wirecast", "Resolume", "RTMP"], image: "images/gallery-on-air.jpeg" },
+  { id: "routing", title: "Signal Routing & Fault Isolation", rate: "AED 1,000–1,200 / day", description: "SDI/fibre routing and Layer-1 diagnostics to isolate signal faults. NDI basics, with developing AV-over-IP capability.", tags: ["Signal routing", "Layer-1 diagnostics", "NDI basics"], image: "images/gallery-server-room.jpg" },
+  { id: "rigging", title: "Broadcast Installation & Rigging", rate: "AED 900–1,100 / day", description: "Camera-to-CCU fibre runs, SDI distribution, converters and complete cabling for major events and world championships.", tags: ["Camera-to-CCU", "SDI / fibre", "Complete cabling"], image: "images/gallery-ob-van.jpg" },
+  { id: "cg", title: "CG & Screen Operator", rate: "AED 700–900 / day", description: "On-screen graphics and presentation screen operation for live events, conferences and forums.", tags: ["On-screen graphics", "Presentation screens"], image: "images/gallery-control-station.jpg" },
+  { id: "teleprompter", title: "Teleprompter Operator", rate: "AED 600–800 / day", description: "Script preparation, cueing and paced scrolling, working with presenters and the production team throughout the show.", tags: ["Presenter support", "Live cueing"], image: "images/gallery-event-2.jpg" },
+  { id: "equipment", title: "Equipment Sourcing", rate: "By quotation", description: "Camera and broadcast equipment arranged through trusted sources and partners when your production needs it.", tags: ["Cameras", "Broadcast kit", "Via partners"], image: "images/gallery-evs-equipment.jpg" },
+  { id: "crew", title: "Crew & Multi-Position Staffing", rate: "By quotation", description: "More than one position to fill? Experienced crew sourced through our network for multi-position productions.", tags: ["Multi-position", "Crew sourcing", "Full productions"], image: "images/gallery-control-room.jpeg" },
 ] as const;
 export type ServiceId = typeof services[number]["id"];
 const serviceIds = services.map(service => service.id) as [ServiceId, ...ServiceId[]];
@@ -35,6 +36,6 @@ export type BookingInput = { service: string; date: string; venue: string };
 export function createBooking(input: BookingInput, today = todayInUAE()) {
   const data = bookingSchema(today).parse(input);
   const service = services.find(item => item.id === data.service)!;
-  const message = `Hi Mahmoud, I'd like to check availability for broadcast operation services.\n\nService: ${service.title}\nEvent date: ${data.date}\nVenue / emirate: ${data.venue}\n\nOperator rate: ${RATE_LABEL}\n${RATE_NOTE}\n\nPlease confirm availability, tasks and any equipment requirements. I understand this is a booking enquiry, not a confirmed booking.`;
+  const message = `Hi Mahmoud, I'd like to check availability for broadcast operation services.\n\nService / position: ${service.title}\nIndicative rate: ${service.rate}\nEvent date: ${data.date}\nVenue / emirate: ${data.venue}\n\n${RATE_NOTE}\n\nPlease confirm availability, tasks and any equipment or crew requirements. I understand this is a booking enquiry, not a confirmed booking.`;
   return { message, whatsapp: `${WHATSAPP_URL}?text=${encodeURIComponent(message)}`, email: `mailto:${EMAIL}?subject=${encodeURIComponent("Broadcast booking enquiry")}&body=${encodeURIComponent(message)}` };
 }

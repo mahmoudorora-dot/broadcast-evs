@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -6,17 +6,17 @@
 
 @layer base {
   :root {
-    --background: 226 60% 4%;
+    --background: 40 20% 4%;
     --foreground: 210 40% 97%;
 
-    --card: 224 45% 8%;
+    --card: 40 14% 8%;
     --card-foreground: 210 40% 96%;
 
-    --popover: 224 45% 9%;
+    --popover: 40 14% 9%;
     --popover-foreground: 210 40% 96%;
 
-    --primary: 192 95% 56%;
-    --primary-foreground: 226 60% 5%;
+    --primary: 43 74% 52%;
+    --primary-foreground: 40 30% 6%;
 
     --secondary: 222 25% 15%;
     --secondary-foreground: 210 40% 92%;
@@ -24,31 +24,31 @@
     --muted: 222 25% 12%;
     --muted-foreground: 215 15% 58%;
 
-    --accent: 192 95% 56%;
-    --accent-foreground: 226 60% 5%;
+    --accent: 43 74% 52%;
+    --accent-foreground: 40 30% 6%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
     --border: 222 25% 16%;
     --input: 222 25% 16%;
-    --ring: 192 95% 56%;
+    --ring: 43 74% 52%;
 
     --radius: 0.5rem;
 
     --silver: 220 12% 74%;
     --silver-foreground: 226 60% 4%;
-    --glow: 192 95% 56%;
+    --glow: 43 74% 52%;
     --live: 0 84% 60%;
 
     --sidebar-background: 224 45% 7%;
     --sidebar-foreground: 210 40% 96%;
-    --sidebar-primary: 192 95% 56%;
+    --sidebar-primary: 43 74% 52%;
     --sidebar-primary-foreground: 226 60% 5%;
     --sidebar-accent: 222 25% 13%;
     --sidebar-accent-foreground: 210 40% 96%;
     --sidebar-border: 222 25% 16%;
-    --sidebar-ring: 192 95% 56%;
+    --sidebar-ring: 43 74% 52%;
   }
 }
 
@@ -129,10 +129,10 @@
 
 @layer base {
   :root {
-    --background: 220 25% 5%;
-    --card: 220 20% 9%;
+    --background: 40 18% 4%;
+    --card: 40 12% 8%;
     --muted-foreground: 215 12% 65%;
-    --border: 220 17% 19%;
+    --border: 40 16% 18%;
   }
   html { scroll-padding-top: 100px; }
   body { min-width: 320px; }
@@ -154,7 +154,7 @@
   .film-strip::before, .film-strip::after { content: ""; position: absolute; inset-inline: 0; height: 7px; background: repeating-linear-gradient(90deg, hsl(var(--background)) 0 10px, transparent 10px 22px); z-index: 1; }
   .film-strip::before { top: 9px; } .film-strip::after { bottom: 9px; }
   .film-track { display: flex; width: max-content; animation: photo-strip 32s linear infinite; }
-  .film-frame { @apply relative w-[230px] sm:w-[280px] h-[190px] sm:h-[220px] overflow-hidden border-x-4 border-background; }
+  .film-frame { @apply relative w-[320px] sm:w-[440px] h-[240px] sm:h-[300px] overflow-hidden border-x-4 border-background; }
   .film-strip:hover .film-track, .film-strip:focus-within .film-track, .film-strip.is-paused .film-track { animation-play-state: paused; }
 }
 @keyframes photo-strip { to { transform: translateX(-50%); } }
@@ -165,3 +165,5 @@
   .film-track > div { flex-wrap: wrap; justify-content: center; }
   .film-track > div[aria-hidden="true"] { display: none; }
 }
+
+.font-accent{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;}
