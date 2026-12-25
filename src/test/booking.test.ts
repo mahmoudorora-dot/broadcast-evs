@@ -2,9 +2,9 @@ import { describe, expect, it } from "vitest";
 import { createBooking, bookingSchema, services, todayInUAE } from "@/lib/booking";
 const input = { service: "evs", date: "2027-01-10", venue: "Dubai World Trade Centre, Dubai" };
 describe("booking enquiry", () => {
-  it("includes the position rate and separate equipment charge", () => {
+  it("keeps numeric prices out of the enquiry and notes separate equipment charge", () => {
     const result = createBooking(input, "2026-12-24");
-    expect(result.message).toContain("AED 1,200–1,500 / day");
+    expect(result.message).not.toContain("AED");
     expect(result.message).toContain("Equipment is charged separately.");
     expect(result.message).toContain("not a confirmed booking");
   });

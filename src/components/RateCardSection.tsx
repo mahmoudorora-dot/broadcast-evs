@@ -12,6 +12,12 @@ const RateCardSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
           <span className="font-display text-base sm:text-xl text-primary whitespace-nowrap">{service.rate}</span>
           <ArrowUpRight size={17} className="hidden sm:block text-primary" />
         </a>)}
+        {[["Quick remote fix — OBS / TikTok LIVE", "From AED 300"], ["Setup + Training + Follow-up package", "From AED 1,500"]].map(([title, rate]) => <div key={title} className="grid grid-cols-[1fr_auto] sm:grid-cols-[3rem_1fr_auto_2rem] items-center gap-3 sm:gap-5 px-5 sm:px-7 py-5 border-t border-border">
+          <span className="hidden sm:block font-mono text-xs text-muted-foreground">·</span>
+          <span className="font-display text-lg sm:text-2xl">{title}</span>
+          <span className="font-display text-base sm:text-xl text-primary whitespace-nowrap">{rate}</span>
+          <span className="hidden sm:block" />
+        </div>)}
         <div className="grid grid-cols-[1fr_auto] sm:grid-cols-[3rem_1fr_auto_2rem] items-center gap-3 sm:gap-5 px-5 sm:px-7 py-5 border-t border-border bg-background/40">
           <span className="hidden sm:block font-mono text-xs text-muted-foreground">{String(services.length + 1).padStart(2, "0")}</span>
           <span className="font-display text-lg sm:text-2xl">Full project / multi-day production</span>

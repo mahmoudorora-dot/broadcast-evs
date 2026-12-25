@@ -11,7 +11,6 @@ const ServicesSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
           <img src={withBase(service.image)} alt={service.title} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <div className="absolute inset-0 bg-gradient-to-t from-background/85 via-transparent to-transparent" />
           <span className="absolute top-4 left-4 font-mono text-xs text-foreground/80">0{i + 1}</span>
-          <p className="absolute bottom-4 left-5 font-display text-xl text-primary">{service.rate}</p>
         </div>
         <div className="p-6 sm:p-7 flex flex-col flex-1">
           <h3 className="font-display text-2xl sm:text-3xl leading-tight">{service.title}</h3>
