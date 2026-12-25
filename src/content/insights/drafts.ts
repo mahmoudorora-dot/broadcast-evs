@@ -88,7 +88,7 @@ export const draftArticles: DraftArticle[] = [
       {
         heading: "Booking CG and teleprompter in the UAE",
         paragraphs: [
-          "If your conference, forum or award ceremony in Dubai or the Emirates needs CG, screen operation or teleprompter covered by someone who has run those desks live, see the rate card for the position and book on WhatsApp.",
+          "If your conference, forum or award ceremony in Dubai or the Emirates needs CG, screen operation or teleprompter covered by someone who has run those desks live, contact me for a competitive quote and book on WhatsApp.",
         ],
       },
     ],

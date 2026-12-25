@@ -133,7 +133,7 @@ export const publishedArticles: Article[] = [
       {
         heading: "Why productions book a dedicated operator",
         paragraphs: [
-          "A director cannot direct and hunt for replays at the same time. A dedicated EVS operator in Dubai or anywhere in the Gulf keeps replay, slow-motion and highlights ready on demand, so the broadcast never waits for its own pictures. If your next match or tournament needs that desk covered, check the rate card and book the position on WhatsApp.",
+          "A director cannot direct and hunt for replays at the same time. A dedicated EVS operator in Dubai or anywhere in the Gulf keeps replay, slow-motion and highlights ready on demand, so the broadcast never waits for its own pictures. If your next match or tournament needs that desk covered, contact me for a competitive quote and book the position on WhatsApp.",
         ],
       },
     ],
@@ -158,7 +158,7 @@ export const publishedArticles: Article[] = [
       { heading: "قبل المباراة: الاستعداد هو العمل", paragraphs: ["يبدأ اليوم بالفحوصات لا بالإعادات. على أنظمة EVS XT2/XT3 مع تحكم LSM-VIA أتحقق أن كل كاميرا تُسجَّل على القنوات الصحيحة، وأن الصوت موجود ويُراقَب، وأن قائمة التشغيل وتسمية المقاطع جاهزة لسير عمل المخرج. مكتب إعادة مضبوط خطأً عصرًا يصبح مشكلة على الهواء مساءً.", "في هذا الوقت أيضًا أؤكد قناة التواصل مع المخرج وأولويات المنتج لأبرز اللقطات وأي عناصر رعاية أو جرافيك يجب أن تظهر مع الإعادات. معرفة ما يريده المخرج قبل المباراة هي ما يجعل أول إعادة سريعة."] },
       { heading: "أثناء المباراة: سرعة مع حُكم سليم", paragraphs: ["على الهواء العمل حلقة متصلة: متابعة كل الزوايا، تحديد اللحظة، بناء المقطع، وتجهيزه قبل أن يطلبه المخرج. دقة نقاط البداية والنهاية مهمة؛ إعادة تبدأ متأخرة ثانيتين قد تفقد لحظة الاحتكاك التي سببت الخطأ. وسرعة الحركة البطيئة قرار تقديري: كافية لإظهار التفاصيل دون قتل اللحظة.", "في الوقت نفسه أبني قصة المباراة بالمقاطع: الفرص والتصديات واللقطات الجدلية والاحتفالات. هذه المقاطع تصبح أبرز لقطات الشوطين والمباراة، فتصنيفها جيدًا أثناء اللعب يوفر وقت الجميع لاحقًا."] },
       { heading: "بعد المباراة: أبرز اللقطات والتسليم", paragraphs: ["صافرة النهاية ليست النهاية. باقة أبرز اللقطات يجب أن تُجمَّع وتُفحص وتُعرض بسلاسة، والمقاطع المهمة تُسلَّم للأخبار والسوشيال ميديا والأرشيف. قائمة مقاطع مرتبة تعني أن الفريق التالي يجد أي لحظة في ثوانٍ."] },
-      { heading: "لماذا تحجز الإنتاجات مشغّلًا متخصصًا؟", paragraphs: ["المخرج لا يستطيع الإخراج والبحث عن الإعادات في وقت واحد. مشغّل EVS متخصص في دبي أو أي مكان بالخليج يبقي الإعادة والحركة البطيئة وأبرز اللقطات جاهزة عند الطلب، فلا ينتظر البث صوره. إذا احتاجت مباراتك أو بطولتك القادمة هذا المكتب، راجع بطاقة الأسعار واحجز البوزيشن عبر واتساب."] },
+      { heading: "لماذا تحجز الإنتاجات مشغّلًا متخصصًا؟", paragraphs: ["المخرج لا يستطيع الإخراج والبحث عن الإعادات في وقت واحد. مشغّل EVS متخصص في دبي أو أي مكان بالخليج يبقي الإعادة والحركة البطيئة وأبرز اللقطات جاهزة عند الطلب، فلا ينتظر البث صوره. إذا احتاجت مباراتك أو بطولتك القادمة هذا المكتب، تواصل معي لعرض سعر تنافسي واحجز البوزيشن عبر واتساب."] },
     ],
   }
 ];

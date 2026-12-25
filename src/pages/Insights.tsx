@@ -77,7 +77,7 @@ const Insights = () => {
               <MessageCircle size={18} /> Book a position on WhatsApp
             </a>
             <Link to="/#rates" className="action-secondary">
-              See rates by position <ArrowUpRight size={16} />
+              See competitive rates <ArrowUpRight size={16} />
             </Link>
           </div>
         </section>

@@ -95,7 +95,7 @@ const Article = () => {
             <h2 className="font-display text-2xl font-semibold">Need this position on your next show?</h2>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
               {serviceLabel ? `${serviceLabel} is available to book in Dubai and across the Gulf. ` : ""}
-              Rates are by position; I can also help arrange equipment or additional crew on request, by quotation.
+              Competitive rates by position; I can also help arrange equipment or additional crew on request, by quotation.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary">
@@ -105,7 +105,7 @@ const Article = () => {
                 All services <ArrowUpRight size={16} />
               </Link>
               <Link to="/#rates" className="action-secondary">
-                Rate card <ArrowUpRight size={16} />
+                Competitive rates <ArrowUpRight size={16} />
               </Link>
             </div>
           </div>

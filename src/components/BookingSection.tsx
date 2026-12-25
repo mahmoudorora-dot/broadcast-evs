@@ -34,7 +34,7 @@ const BookingSection = ({ service, onSelect }: { service: ServiceId | ""; onSele
       <div className="relative bg-card p-7 sm:p-10 border-b lg:border-b-0 lg:border-r border-border">
         <p className="section-label">Booking enquiry</p><h3 className="text-3xl sm:text-4xl font-display font-semibold">Build your enquiry.</h3>
         <p className="text-sm text-muted-foreground leading-relaxed mt-4">Choose your position or service, date and venue. Your details become a ready-to-send WhatsApp message.</p>
-        <div className="mt-8 pt-6 border-t border-border"><p className="text-3xl font-display text-primary">{RATE_LABEL}</p><p className="text-sm text-silver mt-2">All prices are listed in one place — see the <a href="#rates" className="text-primary underline underline-offset-4">rate card</a>. Equipment or additional crew can be arranged on request, by quotation.</p><p className="text-sm text-silver mt-2 leading-relaxed">{RATE_NOTE}</p></div>
+        <div className="mt-8 pt-6 border-t border-border"><p className="text-3xl font-display text-primary">{RATE_LABEL}</p><p className="text-sm text-silver mt-2">Competitive rates — see the <a href="#rates" className="text-primary underline underline-offset-4">rates section</a>. Equipment or additional crew can be arranged on request, by quotation.</p><p className="text-sm text-silver mt-2 leading-relaxed">{RATE_NOTE}</p></div>
         <p className="mt-8 text-xs text-muted-foreground flex items-start gap-2"><Check size={15} className="shrink-0 text-primary" /> Availability and scope confirmed before booking.</p>
       </div>
       <form onSubmit={submit} noValidate className="p-7 sm:p-10 bg-background min-w-0">
