@@ -97,8 +97,9 @@ export const publishedArticles: Article[] = [
     keyword: "EVS replay operator Dubai",
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
-    image: "images/gallery-evs-operator.jpeg",
-    imageAlt: "EVS replay operator working at a live sports production desk",
+    // Article cover image: replace this path when Mahmoud adds his EVS photos (file goes in public/images/).
+    image: "images/gallery-evs-equipment.jpg",
+    imageAlt: "Rear panel of an EVS XT replay server with SDI connections",
     readingMinutes: 5,
     publishedAt: "2026-12-25",
     lang: "en",
@@ -136,7 +137,7 @@ export const publishedArticles: Article[] = [
         ],
       },
     ],
-  },,
+  },
   {
     slug: "evs-replay-operator-dubai-ar",
     title: "مشغّل EVS في دبي: ما الذي يجب أن يعرفه المنتج قبل يوم المباراة؟",
@@ -145,8 +146,9 @@ export const publishedArticles: Article[] = [
     keyword: "مشغل EVS دبي",
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
-    image: "images/gallery-evs-operator.jpeg",
-    imageAlt: "مشغّل إعادة EVS يعمل في مكتب إنتاج رياضي مباشر",
+    // صورة غلاف المقال: تُستبدل من هنا عند إضافة صور EVS الجديدة (الملف في public/images/).
+    image: "images/gallery-evs-equipment.jpg",
+    imageAlt: "اللوحة الخلفية لجهاز إعادة EVS XT بتوصيلات SDI",
     readingMinutes: 5,
     publishedAt: "2026-12-25",
     lang: "ar",
