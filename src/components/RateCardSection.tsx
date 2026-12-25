@@ -25,7 +25,7 @@ const RateCardSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
           <span className="hidden sm:block" />
         </div>
       </div>
-      <p className="mt-5 text-xs sm:text-sm text-muted-foreground leading-relaxed">{RATE_NOTE} <span lang="ar">الأسعار استرشادية، والسعر النهائي حسب البوزيشن والساعات والمكان والمعدات.</span></p>
+      <p className="mt-5 text-xs sm:text-sm text-muted-foreground leading-relaxed">{RATE_NOTE} <span lang="ar" dir="rtl" className="[unicode-bidi:isolate]">الأسعار استرشادية، والسعر النهائي حسب البوزيشن والساعات والمكان والمعدات.</span></p>
     </div>
   </section>
 );

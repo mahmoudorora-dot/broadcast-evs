@@ -157,7 +157,7 @@ const GallerySection = () => {
                       />
                     )}
                   </div>
-                  <div className="p-5">
+                  <div className="p-5" lang={/[\u0600-\u06FF]/.test(item.title) ? "ar" : undefined} dir={/[\u0600-\u06FF]/.test(item.title) ? "rtl" : undefined}>
                     <h3 className="font-display font-bold text-foreground mb-1">{item.title}</h3>
                     <p className="text-xs text-muted-foreground">{item.description}</p>
                   </div>
