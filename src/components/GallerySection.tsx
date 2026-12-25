@@ -34,8 +34,8 @@ const workPhotos = [
 ];
 
 const albumVideos = [
-  { src: withBase("videos/album/album-multiview.mp4"), poster: withBase("images/album/album-multiview-poster.jpg"), caption: "Multiviewer wall and vision mixer — live production" },
-  { src: withBase("videos/album/album-switcher-stage.mp4"), poster: withBase("images/album/album-switcher-stage-poster.jpg"), caption: "Vision mixing for a live stage event" },
+  { src: withBase("videos/album/album-multiview.mp4"), poster: withBase("images/album/album-multiview-poster.jpg"), caption: "Control Room" },
+  { src: withBase("videos/album/album-switcher-stage.mp4"), poster: withBase("images/album/album-switcher-stage-poster.jpg"), caption: "Control Room" },
 ];
 
 const achievements = [

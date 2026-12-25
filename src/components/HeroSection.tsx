@@ -20,13 +20,13 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/55 to-background/20" />
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent" />
       </div>
-      <div className="site-container relative pt-36 pb-14 lg:pb-20 w-full">
+      <div className="site-container relative pt-36 pb-14 lg:pb-20 w-full min-w-0 overflow-hidden">
         <p className="section-label"><span className="h-2 w-2 rounded-full bg-primary animate-pulse" /> Mahmoud Orabi · EVS & Broadcast Operator · Dubai / UAE</p>
-        <h1 className="text-[clamp(3.2rem,8vw,7rem)] leading-[1.02] font-display">Mahmoud Orabi<br /><span className="font-accent text-primary">EVS & Broadcast Operator, Dubai.</span></h1>
+        <h1 className="text-[clamp(2.6rem,11vw,7rem)] break-words leading-[1.02] font-display">Mahmoud Orabi<br /><span className="font-accent text-primary">EVS & Broadcast Operator, Dubai.</span></h1>
         <p className="mt-6 max-w-2xl text-lg sm:text-xl text-silver leading-relaxed">I'm Mahmoud Orabi, a Dubai-based broadcast operator available for freelance bookings: EVS replay, CG, teleprompter, streaming, installation and signal routing. I can also help arrange equipment or additional crew on request.</p>
         <p lang="ar" dir="rtl" className="mt-3 max-w-2xl text-left text-sm text-silver [unicode-bidi:isolate]">محمود عرابي — مشغّل <bdi>EVS</bdi> وبث مباشر في دبي، متاح للحجز الفريلانس — الأسعار حسب البوزيشن</p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary"><MessageCircle size={18} /> Book on WhatsApp <ArrowUpRight size={17} /></a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary !text-black [&>svg]:text-black" style={{color:"#111111"}}><MessageCircle size={18} /> Book on WhatsApp <ArrowUpRight size={17} /></a>
           <a href="#rates" className="action-secondary">Rates by position <ArrowDown size={16} /></a>
         </div>
         <p className="mt-5 max-w-xl text-xs sm:text-sm text-muted-foreground leading-relaxed">{RATE_NOTE}</p>

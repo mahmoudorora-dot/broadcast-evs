@@ -8,10 +8,7 @@ import { withBase } from "@/lib/media";
 // representative frames from each clip itself, so the first image always
 // matches the video. All clips are portrait phone footage.
 const videos = [
-  { src: "videos-optimized/showreel-3.mp4", caption: "Control room & multiviewer wall", poster: "images/posters/showreel-3.jpg", duration: "0:19" },
-  { src: "videos-optimized/showreel-2.mp4", caption: "Vision mixer & control panel", poster: "images/posters/showreel-2.jpg", duration: "0:24" },
-  { src: "videos-optimized/showreel-4.mp4", caption: "Studio floor & playback position", poster: "images/posters/showreel-4.jpg", duration: "0:06" },
-  { src: "videos-optimized/showreel-5.mp4", caption: "Replay & playback workstation", poster: "images/posters/showreel-5.jpg", duration: "0:30" },
+  { src: "videos-optimized/showreel-5.mp4", caption: "Screen Operator", poster: "images/posters/showreel-5.jpg", duration: "0:30" },
   { src: "videos-optimized/showreel-6.mp4", caption: "Live event fireworks finale", poster: "images/posters/showreel-6.jpg", duration: "0:31" },
   { src: "videos-optimized/attached-video-1.mp4", caption: "OB control room on site", poster: "images/posters/attached-video-1.jpg", duration: "0:27" },
   { src: "videos-optimized/20260517_122626.mp4", caption: "Field production control room", poster: "images/posters/20260517_122626.jpg", duration: "0:25" },

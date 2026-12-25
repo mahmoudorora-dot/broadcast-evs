@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Manrope:wght@300;400;500;600;700&display=swap');
 
 @tailwind base;
+html, body { overflow-x: clip; max-width: 100%; }
 @tailwind components;
 @tailwind utilities;
 
@@ -143,7 +144,7 @@
   .section-space { @apply py-16 md:py-24; }
   .section-label { @apply flex items-center gap-3 text-[10px] sm:text-xs font-medium uppercase tracking-[0.2em] text-primary mb-4; }
   .section-title { @apply font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-semibold tracking-tight leading-[1.08]; }
-  .action-primary { @apply inline-flex items-center gap-2.5 px-5 py-3.5 rounded-sm bg-primary text-primary-foreground text-sm font-semibold transition-colors hover:bg-primary/85; }
+  .action-primary { @apply inline-flex items-center gap-2.5 px-5 py-3.5 rounded-sm bg-primary text-sm font-semibold transition-colors hover:bg-primary/85; color: #111111 !important; } .action-primary svg { color: #111111 !important; }
   .action-secondary { @apply inline-flex items-center gap-2.5 px-5 py-3.5 rounded-sm border border-border bg-background/30 text-foreground text-sm font-medium transition-colors hover:border-primary/60 hover:bg-primary/5; }
   .service-card { @apply flex flex-col p-6 sm:p-7 border border-border rounded-sm bg-card/50 transition-all duration-300 hover:border-primary/50 hover:bg-card; }
   .form-label { @apply block text-xs font-medium text-silver mb-2; }
