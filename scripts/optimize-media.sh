@@ -63,9 +63,41 @@ for name in \
   attached-photo-1 attached-photo-2 attached-photo-3 attached-photo-4 attached-photo-5 \
   certificate-mansour badge-zayed-festival; do
   for ext in jpg jpeg png; do
-    input="public/images/$name.$ext"
+    case "$name" in
+      album/*) input="public/images/$name.$ext" ;;
+      *) input="source-media/images/$name.$ext" ;;
+    esac
     [ -f "$input" ] || continue
     webp "$input" "$WEBP_DIR/$(basename "$name").webp" 800 76
+    break
+  done
+done
+
+# Social preview images (JPEG) for the static landing pages. Social crawlers
+# handle JPEG more reliably than WebP, so these stay small JPEGs instead of
+# the multi-megabyte originals in source-media/images.
+OG_DIR="public/images/og"
+mkdir -p "$OG_DIR"
+
+# og <input> <output.jpg>
+og() {
+  local input="$1" output="$2"
+  [ -f "$input" ] || { echo "skip (missing): $input"; return 0; }
+  if [ -f "$output" ] && [ "$output" -nt "$input" ] && [ "${FORCE_MEDIA:-}" != "1" ]; then
+    echo "skip (up to date): $output"
+    return 0
+  fi
+  echo "og: $input -> $output"
+  ffmpeg -v error -y -i "$input" -frames:v 1 \
+    -vf "scale='min(1200,iw)':-2" -q:v 4 "$output.tmp.jpg"
+  mv "$output.tmp.jpg" "$output"
+}
+
+for og in gallery-control-room gallery-evs-equipment gallery-stadium gallery-server-room; do
+  for ext in jpg jpeg png; do
+    input="source-media/images/$og.$ext"
+    [ -f "$input" ] || continue
+    og "$input" "$OG_DIR/$og.jpg"
     break
   done
 done
@@ -126,4 +158,4 @@ poster source-media/videos/attached-video-1.mp4 public/images/posters/attached-v
 poster source-media/videos/20260517_122626.mp4  public/images/posters/20260517_122626.jpg  7  540
 
 echo "media optimization done:"
-du -sh public/videos-optimized public/images/posters public/images/webp
+du -sh public/videos-optimized public/images/posters public/images/webp public/images/og
