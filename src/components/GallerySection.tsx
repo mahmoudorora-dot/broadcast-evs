@@ -4,6 +4,13 @@ import { useState } from "react";
 import { withBase } from "@/lib/media";
 
 const workPhotos = [
+  { src: withBase("images/album/album-switcher-desk.jpg"), caption: "Mahmoud at the vision mixer — live production" },
+  { src: withBase("images/album/album-libya-evs.jpg"), caption: "EVS operation — Libya military parade production, personal work experience" },
+  { src: withBase("images/album/album-evs-replay.jpg"), caption: "EVS replay position — live production" },
+  { src: withBase("images/album/album-teleprompter-studio.jpg"), caption: "Teleprompter position — studio production" },
+  { src: withBase("images/album/album-fibre-rack.jpg"), caption: "Fibre and SDI cabling — broadcast installation" },
+  { src: withBase("images/album/album-ob-evs.jpg"), caption: "Inside the OB truck — EVS and vision mixing" },
+  { src: withBase("images/album/album-stage-screen.jpg"), caption: "Stage and LED screen — live event production" },
   { src: withBase("images/gallery-event-1.jpg"), caption: "From live productions — general album" },
   { src: withBase("images/gallery-event-2.jpg"), caption: "From live productions — general album" },
   { src: withBase("images/gallery-on-air.jpeg"), caption: "From live productions — general album" },
@@ -22,6 +29,11 @@ const workPhotos = [
   { src: withBase("images/attached-photo-3.jpg"), caption: "From live productions — general album" },
   { src: withBase("images/attached-photo-4.jpg"), caption: "From live productions — general album" },
   { src: withBase("images/attached-photo-5.jpg"), caption: "From live productions — general album" },
+];
+
+const albumVideos = [
+  { src: withBase("videos/album/album-multiview.mp4"), poster: withBase("images/album/album-multiview-poster.jpg"), caption: "Multiviewer wall and vision mixer — live production" },
+  { src: withBase("videos/album/album-switcher-stage.mp4"), poster: withBase("images/album/album-switcher-stage-poster.jpg"), caption: "Vision mixing for a live stage event" },
 ];
 
 const achievements = [
@@ -106,6 +118,15 @@ const GallerySection = () => {
                 </motion.div>
               );
             })}
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+            {albumVideos.map((video) => (
+              <figure key={video.src} className="rounded-lg overflow-hidden border border-border bg-card">
+                <video src={video.src} poster={video.poster} controls playsInline preload="metadata" className="w-full aspect-[9/16] object-cover bg-black" />
+                <figcaption className="p-3 text-xs text-muted-foreground">{video.caption}</figcaption>
+              </figure>
+            ))}
           </div>
         </motion.div>
 

@@ -18,6 +18,19 @@ command -v ffmpeg >/dev/null 2>&1 || { echo "ffmpeg is required to optimize medi
 
 mkdir -p public/videos-optimized public/images/posters
 
+# Album media is committed as base64 text (public/media-b64/*.b64) because the
+# publishing route is text-only; decode to real media before the build.
+mkdir -p public/images/album public/videos/album
+for f in public/media-b64/*.b64; do
+  [ -e "$f" ] || continue
+  name="$(basename "$f" .b64)"
+  case "$name" in
+    *.mp4) base64 -d "$f" > "public/videos/album/$name" ;;
+    *) base64 -d "$f" > "public/images/album/$name" ;;
+  esac
+done
+
+
 # encode <input> <output> <scale-filter> <maxrate> <audio: keep|strip>
 encode() {
   local input="$1" output="$2" scale="$3" maxrate="$4" audio="$5"
