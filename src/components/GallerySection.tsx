@@ -4,24 +4,24 @@ import { useState } from "react";
 import { withBase } from "@/lib/media";
 
 const workPhotos = [
-  { src: withBase("images/gallery-event-1.jpg"), caption: "Live Event Crew – Control Desk" },
-  { src: withBase("images/gallery-event-2.jpg"), caption: "Vision Mixer – Live Event Operations" },
-  { src: withBase("images/gallery-on-air.jpeg"), caption: "On Air – Live Broadcast Studio" },
-  { src: withBase("images/gallery-control-room.jpeg"), caption: "Broadcast Control Room" },
-  { src: withBase("images/gallery-evs-operator.jpeg"), caption: "EVS Operation – Live Production" },
-  { src: withBase("images/gallery-evs-equipment.jpg"), caption: "EVS XT Server – Signal Routing" },
-  { src: withBase("images/gallery-stadium.jpg"), caption: "Live Sports – Stadium Coverage" },
-  { src: withBase("images/gallery-ob-van.jpg"), caption: "OB Van – Production Switcher" },
-  { src: withBase("images/gallery-server-room.jpg"), caption: "OB Van – Server & Monitoring" },
-  { src: withBase("images/gallery-control-station.jpg"), caption: "Behind the Scenes – Workstation" },
-  { src: withBase("images/gallery-falcon-event.jpg"), caption: "Falcon Championship – Live Event" },
-  { src: withBase("images/gallery-headset-selfie.jpg"), caption: "On Location – Field Work" },
-  { src: withBase("images/gallery-evs-remote.jpg"), caption: "EVS LSM Remote Controller" },
-  { src: withBase("images/attached-photo-1.jpg"), caption: "Professional Broadcasting Setup – Control Room" },
-  { src: withBase("images/attached-photo-2.jpg"), caption: "Live Event Production – Technical Operations" },
-  { src: withBase("images/attached-photo-3.jpg"), caption: "Broadcast Equipment – Advanced Systems" },
-  { src: withBase("images/attached-photo-4.jpg"), caption: "Studio Operations – Professional Environment" },
-  { src: withBase("images/attached-photo-5.jpg"), caption: "Media Production – High-Tech Setup" },
+  { src: withBase("images/gallery-event-1.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-event-2.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-on-air.jpeg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-control-room.jpeg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-evs-operator.jpeg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-evs-equipment.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-stadium.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-ob-van.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-server-room.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-control-station.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-falcon-event.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-headset-selfie.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/gallery-evs-remote.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/attached-photo-1.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/attached-photo-2.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/attached-photo-3.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/attached-photo-4.jpg"), caption: "From live productions — general album" },
+  { src: withBase("images/attached-photo-5.jpg"), caption: "From live productions — general album" },
 ];
 
 const achievements = [
@@ -59,21 +59,21 @@ const GallerySection = () => {
           <div className="flex items-center gap-3 mb-2">
             <Camera size={24} className="text-primary" />
             <h2 className="text-3xl md:text-5xl font-display font-bold">
-              Behind the <span className="text-gradient">Scenes</span>
+              Photo <span className="text-gradient">Album</span>
             </h2>
           </div>
           <div className="w-16 h-1 bg-primary rounded-full mb-4" />
           <p className="text-muted-foreground text-sm mb-10">
-            Snapshots from live productions and broadcast environments.
+            A general album from live productions and broadcast environments — photos are grouped here, separate from the service positions above. <span lang="ar" dir="rtl">ألبوم عام من كواليس الإنتاج والبث المباشر، منفصل عن بوزيشنات الخدمات بالأعلى.</span>
           </p>
 
           {/* Masonry-style grid */}
           <div className="columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
             {workPhotos.map((photo, i) => {
-              const hasError = imageErrors[`work-${photo.caption}`];
+              const hasError = imageErrors[`work-${i}`];
               return (
                 <motion.div
-                  key={photo.caption}
+                  key={`${photo.src}-${i}`}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -94,7 +94,7 @@ const GallerySection = () => {
                         alt={photo.caption}
                         className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-110"
                         loading="lazy"
-                        onError={() => handleImageError(`work-${photo.caption}`, photo.src)}
+                        onError={() => handleImageError(`work-${i}`, photo.src)}
                       />
                     )}
                   </div>
