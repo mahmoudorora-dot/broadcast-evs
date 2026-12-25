@@ -4,6 +4,8 @@ import { useState } from "react";
 import { withBase } from "@/lib/media";
 
 const workPhotos = [
+  { src: withBase("images/album/album-signal-ajman.jpg"), caption: "THE SIGNAL – Ajman Media Forum 2026 — Teleprompter & CG Operator, personal work experience" },
+  { src: withBase("images/album/album-signal-teleprompter.jpg"), caption: "Teleprompter & CG position — THE SIGNAL, Ajman Media Forum 2026, personal work experience" },
   { src: withBase("images/album/album-switcher-desk.jpg"), caption: "Mahmoud at the vision mixer — live production" },
   { src: withBase("images/album/album-libya-evs.jpg"), caption: "EVS operation — Libya military parade production, personal work experience" },
   { src: withBase("images/album/album-evs-replay.jpg"), caption: "EVS replay position — live production" },
