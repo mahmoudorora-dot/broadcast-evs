@@ -4,13 +4,13 @@ import { withBase } from "@/lib/media";
 import SectionHeading from "./SectionHeading";
 const ServicesSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) => (
   <section id="services" aria-label="Broadcast operation services" className="section-space site-container">
-    <SectionHeading number="01" label="Operation services" title="Positions you can book." description="Hands-on operation for the production desk, the stage and the signal chain — plus full TikTok LIVE / OBS streaming setup for creators and companies, and equipment and crew sourcing for full productions. Choose the position your next show needs." />
+    <SectionHeading number="01" label="Operation services" title="Positions you can book." description="Hands-on operation for the production desk, the stage and the signal chain — plus full TikTok LIVE / OBS streaming setup for creators and companies. I can also help arrange equipment or additional crew on request. Choose the position your next show needs." />
     <div className="grid md:grid-cols-2 gap-5">
       {services.map((service, i) => <article key={service.id} className="group border border-border rounded-sm overflow-hidden bg-card/50 hover:border-primary/50 transition-colors flex flex-col">
         <div className="relative h-64 sm:h-80 overflow-hidden">
           <img src={withBase(service.image)} alt={service.title} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
           <div className="absolute inset-0 bg-gradient-to-t from-background/85 via-transparent to-transparent" />
-          <span className="absolute top-4 left-4 font-mono text-xs text-foreground/80">0{i + 1}</span>
+          <span className="absolute top-4 left-4 font-mono text-xs text-foreground/80">{String(i + 1).padStart(2, "0")}</span>
         </div>
         <div className="p-6 sm:p-7 flex flex-col flex-1">
           <h3 className="font-display text-2xl sm:text-3xl leading-tight">{service.title}</h3>

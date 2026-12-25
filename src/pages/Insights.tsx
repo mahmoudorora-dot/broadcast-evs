@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Clock3, MessageCircle } from "lucide-react";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SectionHeading from "@/components/SectionHeading";
-import { pillars, publishedArticles, upcomingTopics, pillarById } from "@/content/insights";
+import { pillars, publishedArticles, pillarById } from "@/content/insights";
 import { WHATSAPP_URL } from "@/lib/booking";
 import { withBase } from "@/lib/media";
 import { useSeo, SITE_URL } from "@/lib/seo";
@@ -33,7 +33,7 @@ const Insights = () => {
             number="06"
             label="Insights"
             title="Notes from the broadcast desk."
-            description="One practical article a week on broadcast operations, the latest production technology and live-event lessons — from real show experience, not press releases. New articles are published here first."
+            description="Practical articles on broadcast operations, production technology and live-event lessons — from my real show experience, not press releases."
           />
           <div className="grid md:grid-cols-3 gap-5">
             {pillars.map((pillar) => (
@@ -60,7 +60,7 @@ const Insights = () => {
                       <h3 className="font-display text-2xl font-semibold">
                         <Link to={`/insights/${article.slug}`} className="hover:text-primary">{article.title}</Link>
                       </h3>
-                      <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{article.description}</p>
+                      <p className="mt-2 text-xs text-muted-foreground">By Mahmoud Orabi · Published 25 December 2026</p><p className="mt-3 text-sm text-muted-foreground leading-relaxed">{article.description}</p>
                       <Link to={`/insights/${article.slug}`} className="inline-flex gap-2 items-center mt-5 text-sm text-primary">
                         Read article <ArrowUpRight size={16} />
                       </Link>
@@ -71,28 +71,6 @@ const Insights = () => {
             </div>
           )}
 
-          <div className="mt-12 border border-border rounded-sm bg-card/50">
-            <p className="px-6 sm:px-7 pt-6 section-label !mb-1">Coming soon — first season topics</p>
-            <ul>
-              {upcomingTopics
-                .filter((topic) => !publishedArticles.some((a) => a.slug === topic.slug))
-                .map((topic) => (
-                  <li key={topic.slug} className="border-t border-border first:border-t-0">
-                    <div className="flex items-center justify-between gap-4 px-6 sm:px-7 py-5">
-                      <span>
-                        <span className="block font-display text-lg sm:text-xl font-semibold">{topic.title}</span>
-                        <span className="mt-1 block text-xs text-muted-foreground">
-                          {pillarById(topic.pillar).label} · {topic.angle}
-                        </span>
-                      </span>
-                      <span className="inline-flex shrink-0 items-center gap-1 text-xs text-primary">
-                        <Clock3 size={13} /> Coming soon
-                      </span>
-                    </div>
-                  </li>
-                ))}
-            </ul>
-          </div>
 
           <div className="mt-10 flex flex-wrap gap-3">
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary">

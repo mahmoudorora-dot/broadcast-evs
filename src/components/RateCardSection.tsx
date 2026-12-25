@@ -7,7 +7,7 @@ const RateCardSection = ({ onSelect }: { onSelect: (id: ServiceId) => void }) =>
       <SectionHeading number="02" label="Rate card" title="Rates by position." description="Indicative day rates in AED; full streaming setup packages are quoted after assessing your devices, internet and cameras. The final quote depends on the position, hours, location and equipment — equipment is charged separately." />
       <div className="border border-border rounded-sm overflow-hidden">
         {services.map((service, i) => <a key={service.id} href="#booking" onClick={() => onSelect(service.id)} className={`grid grid-cols-[1fr_auto] sm:grid-cols-[3rem_1fr_auto_2rem] items-center gap-3 sm:gap-5 px-5 sm:px-7 py-5 hover:bg-primary/5 transition-colors ${i > 0 ? "border-t border-border" : ""}`}>
-          <span className="hidden sm:block font-mono text-xs text-muted-foreground">0{i + 1}</span>
+          <span className="hidden sm:block font-mono text-xs text-muted-foreground">{String(i + 1).padStart(2, "0")}</span>
           <span className="font-display text-lg sm:text-2xl">{service.title}</span>
           <span className="font-display text-base sm:text-xl text-primary whitespace-nowrap">{service.rate}</span>
           <ArrowUpRight size={17} className="hidden sm:block text-primary" />

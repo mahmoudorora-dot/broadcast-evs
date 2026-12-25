@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight, Clock3 } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { pillars, publishedArticles, upcomingTopics, pillarById } from "@/content/insights";
+import { pillars, publishedArticles, pillarById } from "@/content/insights";
 import { withBase } from "@/lib/media";
 
 const InsightsSection = () => (
@@ -26,7 +26,7 @@ const InsightsSection = () => (
     </div>
     <div className="mt-8 border border-border rounded-sm bg-card/50">
       <p className="px-6 sm:px-7 pt-6 section-label !mb-1">
-        {publishedArticles.length > 0 ? "Latest articles" : "First articles — coming soon"}
+        Latest articles
       </p>
       <ul>
         {(publishedArticles.length > 0
@@ -39,7 +39,7 @@ const InsightsSection = () => (
                 <span className="block font-display text-lg sm:text-xl font-semibold">{item.title}</span>
                 <span className="mt-1 flex items-center gap-2 text-xs text-muted-foreground">
                   {pillarById(item.pillar).label}
-                  {!item.live && <span className="inline-flex items-center gap-1 text-primary"><Clock3 size={12} /> Coming soon</span>}
+                  <span>· Published 25 December 2026</span>
                 </span>
               </span>
               <ArrowUpRight size={18} className="shrink-0 text-primary" />
@@ -49,7 +49,7 @@ const InsightsSection = () => (
       </ul>
     </div>
     <Link to="/insights" className="inline-flex gap-2 items-center mt-8 text-sm text-primary">
-      Explore all Insights topics <ArrowUpRight size={16} />
+      Explore all Insights <ArrowUpRight size={16} />
     </Link>
   </section>
 );

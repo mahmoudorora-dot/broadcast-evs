@@ -21,10 +21,10 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-transparent to-transparent" />
       </div>
       <div className="site-container relative pt-36 pb-14 lg:pb-20 w-full">
-        <p className="section-label"><span className="h-2 w-2 rounded-full bg-primary animate-pulse" /> Live broadcast operation services · Dubai / UAE</p>
-        <h1 className="text-[clamp(3.2rem,8vw,7rem)] leading-[1.02] font-display">Your live production.<br /><span className="font-accent text-primary">In capable hands.</span></h1>
-        <p className="mt-6 max-w-2xl text-lg sm:text-xl text-silver leading-relaxed">EVS replay, CG, teleprompter, streaming, installation and signal routing — plus equipment sourcing and multi-position crew when your production needs more.</p>
-        <p lang="ar" className="mt-3 text-sm text-silver">خدمات تشغيل البث المباشر في الإمارات — أسعار حسب البوزيشن</p>
+        <p className="section-label"><span className="h-2 w-2 rounded-full bg-primary animate-pulse" /> Mahmoud Orabi · EVS & Broadcast Operator · Dubai / UAE</p>
+        <h1 className="text-[clamp(3.2rem,8vw,7rem)] leading-[1.02] font-display">Mahmoud Orabi<br /><span className="font-accent text-primary">EVS & Broadcast Operator, Dubai.</span></h1>
+        <p className="mt-6 max-w-2xl text-lg sm:text-xl text-silver leading-relaxed">I'm Mahmoud Orabi, a Dubai-based broadcast operator available for freelance bookings: EVS replay, CG, teleprompter, streaming, installation and signal routing. I can also help arrange equipment or additional crew on request.</p>
+        <p lang="ar" className="mt-3 text-sm text-silver">محمود عرابي — مشغّل بث وEVS في دبي، متاح للحجز — أسعار حسب البوزيشن</p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary"><MessageCircle size={18} /> Book on WhatsApp <ArrowUpRight size={17} /></a>
           <a href="#rates" className="action-secondary">Rates by position <ArrowDown size={16} /></a>
@@ -33,7 +33,7 @@ const HeroSection = () => {
         <div className="mt-12 pt-5 border-t border-foreground/15 flex flex-wrap gap-x-8 gap-y-3 text-[11px] uppercase tracking-[0.16em] text-silver">
           <span className="flex items-center gap-2"><MapPin size={13} className="text-primary" /> Dubai Production City</span>
           <span>Sports & tournaments</span><span>TV & outside broadcasts</span><span>Conferences & forums</span>
-          <span className="lg:ml-auto text-primary">Experience since 2020</span>
+          <span className="lg:ml-auto text-primary">Available for freelance bookings · Experience since 2020</span>
         </div>
       </div>
     </section>

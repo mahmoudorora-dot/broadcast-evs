@@ -39,7 +39,7 @@ const Article = () => {
           image: `${SITE_URL}/${article.image}`,
           datePublished: article.publishedAt,
           author: { "@type": "Person", name: "Mahmoud Fathy Orabi", url: `${SITE_URL}/` },
-          publisher: { "@type": "Organization", name: "orabi.media", url: `${SITE_URL}/` },
+          publisher: { "@type": "Person", name: "Mahmoud Fathy Orabi", url: `${SITE_URL}/` },
           mainEntityOfPage: `${SITE_URL}/insights/${article.slug}`,
           keywords: article.keyword,
         }
@@ -62,7 +62,7 @@ const Article = () => {
           <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08]">{heading}</h1>
           {article && (
             <p className="mt-4 text-sm text-muted-foreground">
-              By Mahmoud Orabi · {article.readingMinutes} min read
+              By Mahmoud Orabi · Published 25 December 2026 · {article.readingMinutes} min read
             </p>
           )}
           {article ? (
@@ -95,7 +95,7 @@ const Article = () => {
             <h2 className="font-display text-2xl font-semibold">Need this position on your next show?</h2>
             <p className="mt-2 text-sm text-muted-foreground leading-relaxed">
               {serviceLabel ? `${serviceLabel} is available to book in Dubai and across the Gulf. ` : ""}
-              Rates are by position; equipment sourcing and multi-position crew are available by quotation.
+              Rates are by position; I can also help arrange equipment or additional crew on request, by quotation.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="action-primary">

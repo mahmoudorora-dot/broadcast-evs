@@ -32,7 +32,7 @@ const socials = [
   },
   {
     label: "WhatsApp",
-    href: "https://wa.me/971564669092",
+    href: "https://wa.me/971564669092?text=" + encodeURIComponent("Hi Mahmoud, I found orabi.media and would like to check your availability. Date, venue and service: "),
     icon: <MessageCircle size={16} />,
   },
   {
