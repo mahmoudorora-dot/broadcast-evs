@@ -13,7 +13,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "prebuild": "bash scripts/optimize-media.sh",
-    "postbuild": "node scripts/spa-routes.mjs"
+    "postbuild": "node scripts/spa-routes.mjs && node scripts/build-sw.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

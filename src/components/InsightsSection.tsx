@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { pillars, publishedArticles, pillarById } from "@/content/insights";
+import { pillars, publishedArticles, upcomingTopics, pillarById } from "@/content/insights";
 import { withBase } from "@/lib/media";
 
 const InsightsSection = () => (

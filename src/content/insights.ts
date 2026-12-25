@@ -43,7 +43,7 @@ export const pillars: Pillar[] = [
     title: "From the control room floor",
     description:
       "Practical notes on EVS replay, CG and teleprompter operation, installation, signal paths and the checks that keep a live show on air.",
-    image: "images/gallery-control-room.jpeg",
+    image: "images/webp/gallery-control-room.webp",
     imageAlt: "Broadcast control room with replay and production monitors",
   },
   {
@@ -52,7 +52,7 @@ export const pillars: Pillar[] = [
     title: "New tools, explained plainly",
     description:
       "AV-over-IP, NDI, SMPTE ST 2110, cloud streaming and AI in replay and graphics — what is ready to use now, and what is still developing.",
-    image: "images/gallery-server-room.jpg",
+    image: "images/webp/gallery-server-room.webp",
     imageAlt: "Broadcast signal routing and server equipment",
   },
   {
@@ -61,7 +61,7 @@ export const pillars: Pillar[] = [
     title: "Lessons from live productions",
     description:
       "Behind-the-scenes notes from world championships, media forums and live events across the UAE, the Gulf and beyond.",
-    image: "images/gallery-stadium.jpg",
+    image: "images/webp/gallery-stadium.webp",
     imageAlt: "Stadium prepared for a live sports broadcast",
   },
 ];
@@ -98,7 +98,7 @@ export const publishedArticles: Article[] = [
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
     // Article cover image: replace this path when Mahmoud adds his EVS photos (file goes in public/images/).
-    image: "images/gallery-evs-equipment.jpg",
+    image: "images/webp/gallery-evs-equipment.webp",
     imageAlt: "Rear panel of an EVS XT replay server with SDI connections",
     readingMinutes: 5,
     publishedAt: "2026-12-25",
@@ -147,7 +147,7 @@ export const publishedArticles: Article[] = [
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
     // صورة غلاف المقال: تُستبدل من هنا عند إضافة صور EVS الجديدة (الملف في public/images/).
-    image: "images/gallery-evs-equipment.jpg",
+    image: "images/webp/gallery-evs-equipment.webp",
     imageAlt: "اللوحة الخلفية لجهاز إعادة EVS XT بتوصيلات SDI",
     readingMinutes: 5,
     publishedAt: "2026-12-25",

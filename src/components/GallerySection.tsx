@@ -3,34 +3,38 @@ import { Camera, Award, AlertTriangle } from "lucide-react";
 import { useState } from "react";
 import { withBase } from "@/lib/media";
 
+// Gallery photos are served as WebP copies generated at build time
+// (public/images/webp/*.webp, see scripts/optimize-media.sh).
+const webp = (name: string) => withBase(`images/webp/${name}.webp`);
+
 const workPhotos = [
-  { src: withBase("images/album/album-signal-ajman.jpg"), caption: "THE SIGNAL – Ajman Media Forum 2026 — Teleprompter & CG Operator, personal work experience" },
-  { src: withBase("images/album/album-signal-teleprompter.jpg"), caption: "Teleprompter & CG position — THE SIGNAL, Ajman Media Forum 2026, personal work experience" },
-  { src: withBase("images/album/album-switcher-desk.jpg"), caption: "Mahmoud at the vision mixer — live production" },
-  { src: withBase("images/album/album-libya-evs.jpg"), caption: "EVS operation — Libya military parade production, personal work experience" },
-  { src: withBase("images/album/album-evs-replay.jpg"), caption: "EVS replay position — live production" },
-  { src: withBase("images/album/album-teleprompter-studio.jpg"), caption: "Teleprompter position — studio production" },
-  { src: withBase("images/album/album-fibre-rack.jpg"), caption: "Fibre and SDI cabling — broadcast installation" },
-  { src: withBase("images/album/album-ob-evs.jpg"), caption: "Inside the OB truck — EVS and vision mixing" },
-  { src: withBase("images/album/album-stage-screen.jpg"), caption: "Stage and LED screen — live event production" },
-  { src: withBase("images/gallery-event-1.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-event-2.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-on-air.jpeg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-control-room.jpeg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-evs-operator.jpeg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-evs-equipment.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-stadium.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-ob-van.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-server-room.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-control-station.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-falcon-event.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-headset-selfie.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/gallery-evs-remote.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/attached-photo-1.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/attached-photo-2.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/attached-photo-3.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/attached-photo-4.jpg"), caption: "From live productions — general album" },
-  { src: withBase("images/attached-photo-5.jpg"), caption: "From live productions — general album" },
+  { src: webp("album-signal-ajman"), caption: "THE SIGNAL – Ajman Media Forum 2026 — Teleprompter & CG Operator, personal work experience" },
+  { src: webp("album-signal-teleprompter"), caption: "Teleprompter & CG position — THE SIGNAL, Ajman Media Forum 2026, personal work experience" },
+  { src: webp("album-switcher-desk"), caption: "Mahmoud at the vision mixer — live production" },
+  { src: webp("album-libya-evs"), caption: "EVS operation — Libya military parade production, personal work experience" },
+  { src: webp("album-evs-replay"), caption: "EVS replay position — live production" },
+  { src: webp("album-teleprompter-studio"), caption: "Teleprompter position — studio production" },
+  { src: webp("album-fibre-rack"), caption: "Fibre and SDI cabling — broadcast installation" },
+  { src: webp("album-ob-evs"), caption: "Inside the OB truck — EVS and vision mixing" },
+  { src: webp("album-stage-screen"), caption: "Stage and LED screen — live event production" },
+  { src: webp("gallery-event-1"), caption: "From live productions — general album" },
+  { src: webp("gallery-event-2"), caption: "From live productions — general album" },
+  { src: webp("gallery-on-air"), caption: "From live productions — general album" },
+  { src: webp("gallery-control-room"), caption: "From live productions — general album" },
+  { src: webp("gallery-evs-operator"), caption: "From live productions — general album" },
+  { src: webp("gallery-evs-equipment"), caption: "From live productions — general album" },
+  { src: webp("gallery-stadium"), caption: "From live productions — general album" },
+  { src: webp("gallery-ob-van"), caption: "From live productions — general album" },
+  { src: webp("gallery-server-room"), caption: "From live productions — general album" },
+  { src: webp("gallery-control-station"), caption: "From live productions — general album" },
+  { src: webp("gallery-falcon-event"), caption: "From live productions — general album" },
+  { src: webp("gallery-headset-selfie"), caption: "From live productions — general album" },
+  { src: webp("gallery-evs-remote"), caption: "From live productions — general album" },
+  { src: webp("attached-photo-1"), caption: "From live productions — general album" },
+  { src: webp("attached-photo-2"), caption: "From live productions — general album" },
+  { src: webp("attached-photo-3"), caption: "From live productions — general album" },
+  { src: webp("attached-photo-4"), caption: "From live productions — general album" },
+  { src: webp("attached-photo-5"), caption: "From live productions — general album" },
 ];
 
 const albumVideos = [
@@ -40,12 +44,12 @@ const albumVideos = [
 
 const achievements = [
   {
-    src: withBase("images/certificate-mansour.jpg"),
+    src: webp("certificate-mansour"),
     title: "شهادة شكر وتقدير",
     description: "جائزة الشيخ منصور بن زايد للتميز الزراعي – الدورة الرابعة 2025-2026",
   },
   {
-    src: withBase("images/badge-zayed-festival.jpg"),
+    src: webp("badge-zayed-festival"),
     title: "Sheikh Zayed Festival 2025",
     description: "AL Fakhr Exhibition – Partner Badge",
   },

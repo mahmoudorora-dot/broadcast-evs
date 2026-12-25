@@ -27,7 +27,7 @@ function setMeta(selector: string, attr: string, value: string) {
 export function useSeo({ title, description, path, image, type = "website", jsonLd, alternates }: SeoOptions) {
   useEffect(() => {
     const url = `${SITE_URL}${path}`;
-    const imageUrl = image ? `${SITE_URL}/${image.replace(/^\/+/, "")}` : `${SITE_URL}/images/hero-background.jpg`;
+    const imageUrl = image ? `${SITE_URL}/${image.replace(/^\/+/, "")}` : `${SITE_URL}/images/posters/hero-bg.jpg`;
     document.title = title;
     setMeta('meta[name="description"]', "content", description);
     setMeta('meta[property="og:title"]', "content", title);

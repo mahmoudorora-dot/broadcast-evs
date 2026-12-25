@@ -4,7 +4,7 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/compone
 import { withBase } from "@/lib/media";
 
 // Web-optimized copies + poster frames are generated at build time from the
-// originals in public/videos (see scripts/optimize-media.sh). Posters are
+// originals in source-media/videos (see scripts/optimize-media.sh). Posters are
 // representative frames from each clip itself, so the first image always
 // matches the video. All clips are portrait phone footage.
 const videos = [
