@@ -37,3 +37,21 @@ Libya 2026 (DIT / technical integration / EVS Operator)
 
 ## Insights
 Practical broadcast articles (EVS operation, NDI vs SDI, AV-over-IP, CG/teleprompter, live-event lessons): https://www.orabi.media/insights
+
+
+## Landing pages
+- https://www.orabi.media/ar/broadcast-operator-dubai/
+- https://www.orabi.media/ar/cg-teleprompter-operator-dubai/
+- https://www.orabi.media/ar/evs-operator-dubai/
+- https://www.orabi.media/ar/gaming-streamer-setup/
+- https://www.orabi.media/ar/obs-tiktok-live-setup-uae/
+- https://www.orabi.media/broadcast-operator-dubai/
+- https://www.orabi.media/cg-teleprompter-operator-dubai/
+- https://www.orabi.media/evs-operator-dubai/
+- https://www.orabi.media/gaming-streamer-setup/
+- https://www.orabi.media/insights/
+- https://www.orabi.media/insights/evs-replay-operator-dubai-ar/
+- https://www.orabi.media/insights/evs-replay-operator-match-day/
+- https://www.orabi.media/obs-tiktok-live-setup-uae/
+
+Legal note: personal website of Mahmoud Orabi, individual operator, not a company/agency, no trade licence or VAT invoicing claim. Event names = personal work experience only, no endorsement implied. No views/income/results guaranteed. Bookings subject to availability, existing commitments and applicable UAE rules.
