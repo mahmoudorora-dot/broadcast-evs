@@ -8,6 +8,7 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import Insights from "./pages/Insights";
 import Article from "./pages/Article";
+import { trackPageView } from "./lib/analytics";
 
 const queryClient = new QueryClient();
 
@@ -25,6 +26,15 @@ const ScrollToTop = () => {
   return null;
 };
 
+/** GA4 page_view on every SPA route change, incl. /insights articles. */
+const AnalyticsTracker = () => {
+  const { pathname, search } = useLocation();
+  useEffect(() => {
+    trackPageView(pathname + search);
+  }, [pathname, search]);
+  return null;
+};
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -32,6 +42,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <AnalyticsTracker />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/insights" element={<Insights />} />
