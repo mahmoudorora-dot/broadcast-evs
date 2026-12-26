@@ -67,7 +67,10 @@ const Article = () => {
           )}
           {article ? (
             <>
-              <img src={withBase(article.image)} alt={article.imageAlt} className="mt-8 w-full aspect-[16/9] rounded-sm border border-border object-cover" />
+              <figure className="mt-8">
+                <img src={withBase(article.image)} alt={article.imageAlt} className="w-full aspect-[16/9] rounded-sm border border-border object-cover" />
+                <figcaption className="mt-2 text-xs text-muted-foreground">{article.imageAlt}</figcaption>
+              </figure>
               <div className="mt-8 space-y-8">
                 {article.body.map((block, i) => (
                   <section key={i}>

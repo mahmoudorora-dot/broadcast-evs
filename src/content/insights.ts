@@ -43,8 +43,8 @@ export const pillars: Pillar[] = [
     title: "From the control room floor",
     description:
       "Practical notes on EVS replay, CG and teleprompter operation, installation, signal paths and the checks that keep a live show on air.",
-    image: "images/gallery-control-room.jpeg",
-    imageAlt: "Broadcast control room with replay and production monitors",
+    image: "images/album/album-evs-replay.jpg",
+    imageAlt: "EVS LSM replay position with multiviewer monitors — Mahmoud Orabi live production work",
   },
   {
     id: "technology",
@@ -52,8 +52,8 @@ export const pillars: Pillar[] = [
     title: "New tools, explained plainly",
     description:
       "AV-over-IP, NDI, SMPTE ST 2110, cloud streaming and AI in replay and graphics — what is ready to use now, and what is still developing.",
-    image: "images/gallery-server-room.jpg",
-    imageAlt: "Broadcast signal routing and server equipment",
+    image: "images/album/album-fibre-rack.jpg",
+    imageAlt: "Fibre and SDI cabling in a broadcast rack — Mahmoud Orabi installation work",
   },
   {
     id: "events",
@@ -61,8 +61,8 @@ export const pillars: Pillar[] = [
     title: "Lessons from live productions",
     description:
       "Behind-the-scenes notes from world championships, media forums and live events across the UAE, the Gulf and beyond.",
-    image: "images/gallery-stadium.jpg",
-    imageAlt: "Stadium prepared for a live sports broadcast",
+    image: "images/album/album-switcher-desk.jpg",
+    imageAlt: "Mahmoud Orabi at the vision mixer during a live event production",
   },
 ];
 
@@ -97,9 +97,9 @@ export const publishedArticles: Article[] = [
     keyword: "EVS replay operator Dubai",
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
-    // Article cover image: replace this path when Mahmoud adds his EVS photos (file goes in public/images/).
-    image: "images/gallery-evs-equipment.jpg",
-    imageAlt: "Rear panel of an EVS XT replay server with SDI connections",
+    // Article cover: Mahmoud's real EVS position inside an OB truck (album photo).
+    image: "images/album/album-ob-evs.jpg",
+    imageAlt: "EVS replay position inside an OB truck — Mahmoud Orabi live production work",
     readingMinutes: 5,
     publishedAt: "2026-12-25",
     lang: "en",
@@ -146,9 +146,9 @@ export const publishedArticles: Article[] = [
     keyword: "مشغل EVS دبي",
     serviceId: "evs",
     serviceLabel: "EVS Replay Operator",
-    // صورة غلاف المقال: تُستبدل من هنا عند إضافة صور EVS الجديدة (الملف في public/images/).
-    image: "images/gallery-evs-equipment.jpg",
-    imageAlt: "اللوحة الخلفية لجهاز إعادة EVS XT بتوصيلات SDI",
+    // غلاف المقال: موقع EVS الحقيقي لمحمود داخل عربة بث (صورة من الألبوم).
+    image: "images/album/album-ob-evs.jpg",
+    imageAlt: "موقع إعادة EVS داخل عربة بث — من عمل محمود عرابي في الإنتاج المباشر",
     readingMinutes: 5,
     publishedAt: "2026-12-25",
     lang: "ar",
