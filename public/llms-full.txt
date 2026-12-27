@@ -1,34 +1,49 @@
-# orabi.media — Live Broadcast Operation Services
+# orabi.media — Stream, OBS and Screen Operator in Dubai / UAE
 
-Mahmoud Orabi provides live broadcast operation services in Dubai / UAE.
-Competitive rates — contact me for a quote based on position, hours, location and equipment. Equipment is charged separately. Positions: EVS Replay; Live Streaming; Signal Routing; Installation/Rigging; CG/Screen; Teleprompter. Equipment sourcing and multi-position crew by quotation.
+Mahmoud Orabi is a Dubai-based individual operator. Priority services for direct booking: stream operator, OBS operator and screen operator in Dubai / UAE, plus full streaming setup and training for creators and TikTokers. EVS replay operation is also available.
+Competitive rates — prices on request, quoted by position, hours, location and equipment. Equipment is charged separately. He can help arrange equipment or additional crew through contacts on request, by quotation.
 WhatsApp: https://wa.me/971564669092
 Email: Mahmoudorora@gmail.com
 LinkedIn: https://www.linkedin.com/in/mahmoud-orabi-0899002a0
 Location: Dubai Production City, Dubai, UAE
 
-## Services
-EVS replay operation: EVS XT2/XT3, LSM-VIA, slow-motion, highlights, clip creation.
-CG and screen operation for live events and forums.
-Teleprompter operation.
-Live streaming and playback: vMix, OBS, Wirecast, Resolume. Cloud streaming experience is RTMP.
-Full broadcast installation and rigging: camera-to-CCU fibre, SDI distribution, converters, complete cabling.
-Signal routing and fault isolation: SDI/fibre, Layer-1 diagnostics, NDI basics, developing AV-over-IP.
+## Priority services
+Stream operator Dubai / UAE: live stream operation and playback with vMix, OBS, Wirecast and Resolume; RTMP cloud streaming experience; events, forums, sports productions and creator streams. https://www.orabi.media/stream-operator-dubai/
+OBS operator Dubai / UAE: OBS scenes, sources, camera, audio and output settings for live shows and creator streams; remote UAE/Saudi or on-site in the UAE. https://www.orabi.media/obs-operator-dubai/
+Screen operator Dubai / UAE: LED wall, presentation screen and CG content operation for live events, conferences and forums. https://www.orabi.media/screen-operator-dubai/
+Creator streaming setup: TikTok LIVE and OBS full setup and training for gaming streamers, TikTokers and small companies, tailored to devices, internet speed and cameras, Arabic and English. No guarantee of views or growth. https://www.orabi.media/obs-tiktok-live-setup-uae/
 
-## Clients and booking
-UAE production companies, TV channels, tournament and event organisers. One day or a full project.
-Send date, venue and event type; confirm tasks and equipment; booking confirmed directly once agreed.
+## Other services
+CG and teleprompter operation for live events and forums.
+EVS replay operation: EVS XT2/XT3, LSM-VIA, slow-motion, highlights, clip creation. https://www.orabi.media/evs-operator-dubai/
+Full broadcast installation and rigging: camera-to-CCU fibre, SDI distribution, converters, complete cabling.
+Signal routing and fault isolation: SDI/fibre, Layer-1 diagnostics, NDI workflows and AV-over-IP signal paths.
 
 ## Experience
 Live production experience since 2020.
 Media House Production, Egypt 2020-2022.
 MAP Production, Dubai since December 2022.
+Selected credits are personal work experience only, with no partnership or endorsement implied: World Snooker Jeddah 2024; Karate Abu Dhabi 2025 and Fujairah 2023-2025; Jiu-Jitsu Abu Dhabi 2025 and Fujairah 2024; THE SIGNAL Ajman 2026 (Teleprompter & CG Operator); Abu Dhabi Strategic Debate 2026 (CG Operator); EIOC Dubai 2026; Libya 2026.
 
-## Selected credits
-World Snooker Championship Jeddah 2024
-World Karate Championship Abu Dhabi 2025 and Fujairah 2023-2025
-World Jiu-Jitsu Championship Abu Dhabi 2025 and Fujairah 2024
-THE SIGNAL - Ajman Media Forum 2026 (Teleprompter & CG Operator)
-13th Abu Dhabi Strategic Debate 2026 (CG Operator)
-EIOC 2026 Dubai (technical production / Zoom integration)
-Libya 2026 (DIT / technical integration / EVS Operator)
+## Landing pages
+- https://www.orabi.media/stream-operator-dubai/
+- https://www.orabi.media/obs-operator-dubai/
+- https://www.orabi.media/screen-operator-dubai/
+- https://www.orabi.media/ar/stream-operator-dubai/
+- https://www.orabi.media/ar/obs-operator-dubai/
+- https://www.orabi.media/ar/screen-operator-dubai/
+- https://www.orabi.media/obs-tiktok-live-setup-uae/
+- https://www.orabi.media/ar/obs-tiktok-live-setup-uae/
+- https://www.orabi.media/gaming-streamer-setup/
+- https://www.orabi.media/ar/gaming-streamer-setup/
+- https://www.orabi.media/broadcast-operator-dubai/
+- https://www.orabi.media/ar/broadcast-operator-dubai/
+- https://www.orabi.media/cg-teleprompter-operator-dubai/
+- https://www.orabi.media/ar/cg-teleprompter-operator-dubai/
+- https://www.orabi.media/insights/
+- https://www.orabi.media/insights/evs-replay-operator-match-day/
+- https://www.orabi.media/insights/evs-replay-operator-dubai-ar/
+- https://www.orabi.media/evs-operator-dubai/
+- https://www.orabi.media/ar/evs-operator-dubai/
+
+Legal note: personal website of Mahmoud Orabi, individual operator, not a company/agency, no trade licence or VAT invoicing claim. Event names = personal work experience only, no endorsement implied. No views, income or results guaranteed. Bookings subject to availability, existing commitments and applicable UAE rules.
