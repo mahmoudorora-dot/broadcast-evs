@@ -89,6 +89,58 @@ export const upcomingTopics: UpcomingTopic[] = [
  */
 export const publishedArticles: Article[] = [
   {
+    slug: "obs-checklist-before-going-live",
+    title: "Before You Go Live: The OBS Checklist That Prevents Most Problems",
+    description:
+      "Upload speed, wired network, source and audio checks, a backup scene and a private test stream: the OBS checklist Mahmoud Orabi runs before any live stream in Dubai and the UAE.",
+    pillar: "operations",
+    keyword: "OBS operator Dubai",
+    serviceId: "streaming",
+    serviceLabel: "OBS & Live Streaming Operator",
+    // Article cover: OBS running during a live event; stream links blurred for safety.
+    image: "images/obs-checklist-live-event.svg",
+    imageAlt: "OBS running during a live event stream — Mahmoud Orabi live streaming work, stream links blurred",
+    readingMinutes: 4,
+    publishedAt: "2026-12-30",
+    lang: "en",
+    alternateSlug: "obs-checklist-before-going-live-ar",
+    body: [
+      { paragraphs: ["Most live-stream problems do not start during the stream. They start before it: settings that were never tested, audio nobody listened to, and an upload speed nobody measured. This is the checklist I run before any stream, whether it is an event or a creator setup."] },
+      { heading: "1. Measure upload speed, not download", paragraphs: ["Streaming uses your upload speed. Test it in the same place, at roughly the same time as the real stream, and keep your bitrate clearly below the real speed. If the connection is unstable, lower the bitrate — a stable lighter picture beats a heavy one that keeps buffering."] },
+      { heading: "2. Wired network before Wi-Fi", paragraphs: ["If you can plug in an Ethernet cable, do it. Wi-Fi can look fine in a test and weaken when the venue fills up. If Wi-Fi is the only option, stay close to the router and test in conditions close to the real stream."] },
+      { heading: "3. Test every source on its own", paragraphs: ["Camera, screen share, videos, and a remote guest — see and hear each source alone before combining them into one scene. That way, if something is wrong, you know exactly where it comes from."] },
+      { heading: "4. Audio matters more than picture", paragraphs: ["Viewers forgive a softer picture. They do not forgive audio that cuts out, sits too low, or echoes. Listen on headphones, keep the microphone level safely below red, and mute every audio source you are not using."] },
+      { heading: "5. Keep a backup scene ready", paragraphs: ["Prepare a short-break scene you can switch to with one click if something fails. It turns a technical problem from a panic on air into a normal pause your audience already understands."] },
+      { heading: "6. Run a private test stream first", paragraphs: ["Do an unlisted or recorded test with the exact same settings, then watch it on your phone as a viewer: picture, audio, delay, and lip sync. Five minutes of testing saves an hour of fixing things in front of your audience."] },
+      { heading: "7. Close everything you do not need", paragraphs: ["Automatic updates, notifications, and apps eating your network or CPU all get closed before going live. During the stream, the streaming machine has one job only.", "A stable stream is not magic settings. It is an organised check before you press the button. If you want your streaming setup adjusted to your own devices and internet speed, or an operator to run the stream at your event, the details are on orabi.media and prices are on request."] },
+    ],
+  },
+  {
+    slug: "obs-checklist-before-going-live-ar",
+    title: "قبل ما تطلع لايف: قائمة فحص OBS اللي بتمنع أغلب المشاكل",
+    description: "سرعة الرفع، كابل الشبكة، فحص المصادر والصوت، مشهد احتياطي وبث تجريبي خاص: قائمة فحص OBS التي يمشي عليها محمود عرابي قبل أي بث مباشر في دبي والإمارات.",
+    pillar: "operations",
+    keyword: "مشغل OBS دبي",
+    serviceId: "streaming",
+    serviceLabel: "OBS & Live Streaming Operator",
+    image: "images/obs-checklist-live-event.svg",
+    imageAlt: "برنامج OBS أثناء بث فعالية مباشرة — من عمل محمود عرابي، روابط البث مطموسة للأمان",
+    readingMinutes: 4,
+    publishedAt: "2026-12-30",
+    lang: "ar",
+    alternateSlug: "obs-checklist-before-going-live",
+    body: [
+      { paragraphs: ["أغلب مشاكل البث المباشر ما بتحصلش أثناء اللايف، هي بتحصل قبله: إعدادات ما اتجربتش، صوت ما اتسمعش، وسرعة رفع ما اتقاستش. دي القائمة اللي بمشي عليها قبل أي بث، سواء فعالية أو ستريم لصانع محتوى."] },
+      { heading: "1. قيس سرعة الرفع، مش التحميل", paragraphs: ["البث بيستهلك سرعة الرفع. قيسها في نفس مكان البث ونفس الوقت تقريبًا، وخلي الـ bitrate أقل من السرعة الفعلية بهامش أمان واضح. لو السرعة بتتذبذب، قلّل الـ bitrate — صورة ثابتة أخف أحسن من صورة تقيلة بتقطع."] },
+      { heading: "2. كابل شبكة قبل الواي فاي", paragraphs: ["لو تقدر توصل كابل Ethernet، اعمل كده. الواي فاي ممكن يبقى كويس في التجربة ويضعف وقت الزحمة. ولو مفيش غير واي فاي، قرّب من الراوتر وجرّب في ظروف شبه وقت البث الحقيقي."] },
+      { heading: "3. جرّب كل مصدر لوحده", paragraphs: ["الكاميرا، مشاركة الشاشة، الفيديوهات، والضيف اللي داخل من بعيد — كل مصدر يتشاف ويتسمع لوحده قبل ما يتجمعوا في مشهد واحد. كده لو في مشكلة هتعرف جاية منين بالظبط."] },
+      { heading: "4. الصوت أهم من الصورة", paragraphs: ["الناس ممكن تستحمل صورة أقل جودة، بس ما بتستحملش صوت بيقطع أو واطي أو فيه صدى. اسمع بسماعة، ظبط مستوى المايك بعيد عن الأحمر، واقفل أي مصدر صوت مش مستخدم."] },
+      { heading: "5. مشهد احتياطي جاهز", paragraphs: ["جهّز مشهد استراحة قصيرة تقدر تروح له بضغطة واحدة لو حصلت مشكلة. ده بيحول العطل من لحظة ارتباك على الهواء لاستراحة عادية الجمهور متعود عليها."] },
+      { heading: "6. بث تجريبي خاص قبل الحقيقي", paragraphs: ["اعمل بثًا تجريبيًا غير معلن أو مسجلًا بنفس الإعدادات، وشوفه من تليفونك كمشاهد: الصورة، الصوت، التأخير، ومزامنة الشفايف مع الكلام. خمس دقايق تجربة بيوفروا ساعة إصلاح قدام الجمهور."] },
+      { heading: "7. اقفل اللي مالوش لازمة", paragraphs: ["التحديثات التلقائية، الإشعارات، والبرامج اللي بتسحب الشبكة أو المعالج — كلها تتقفل قبل اللايف. جهاز البث وقت الهواء شغلته واحدة بس.", "الخلاصة: البث المستقر مش إعدادات سحرية، هو فحص منظم قبل ما تطلع. لو عايز حد يظبط لك إعداد البث على أجهزتك وسرعة الإنترنت عندك، أو يشغّل البث معاك في فعاليتك، التفاصيل على orabi.media والأسعار عند الطلب."] },
+    ],
+  },
+  {
     slug: "evs-replay-operator-match-day",
     title: "EVS Replay Operator in Dubai: What Producers Should Know Before Match Day",
     description:

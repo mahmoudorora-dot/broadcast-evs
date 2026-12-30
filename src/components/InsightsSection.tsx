@@ -30,8 +30,8 @@ const InsightsSection = () => (
       </p>
       <ul>
         {(publishedArticles.length > 0
-          ? publishedArticles.map((a) => ({ slug: a.slug, title: a.title, pillar: a.pillar, live: true }))
-          : upcomingTopics.slice(0, 3).map((t) => ({ slug: t.slug, title: t.title, pillar: t.pillar, live: false }))
+          ? publishedArticles.map((a) => ({ slug: a.slug, title: a.title, pillar: a.pillar, live: true, publishedAt: a.publishedAt }))
+          : upcomingTopics.slice(0, 3).map((t) => ({ slug: t.slug, title: t.title, pillar: t.pillar, live: false, publishedAt: "" }))
         ).map((item) => (
           <li key={item.slug} className="border-t border-border first:border-t-0">
             <Link to={`/insights/${item.slug}`} className="flex items-center justify-between gap-4 px-6 sm:px-7 py-5 hover:bg-primary/5 transition-colors">
@@ -39,7 +39,7 @@ const InsightsSection = () => (
                 <span className="block font-display text-lg sm:text-xl font-semibold">{item.title}</span>
                 <span className="mt-1 flex items-center gap-2 text-xs text-muted-foreground">
                   {pillarById(item.pillar).label}
-                  <span>· Published 25 December 2026</span>
+                  {item.publishedAt && <span>· Published {new Date(item.publishedAt + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</span>}
                 </span>
               </span>
               <ArrowUpRight size={18} className="shrink-0 text-primary" />
