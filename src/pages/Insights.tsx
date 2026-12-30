@@ -60,7 +60,7 @@ const Insights = () => {
                       <h3 className="font-display text-2xl font-semibold">
                         <Link to={`/insights/${article.slug}`} className="hover:text-primary">{article.title}</Link>
                       </h3>
-                      <p className="mt-2 text-xs text-muted-foreground">By Mahmoud Orabi · Published 25 December 2026</p><p className="mt-3 text-sm text-muted-foreground leading-relaxed">{article.description}</p>
+                      <p className="mt-2 text-xs text-muted-foreground">By Mahmoud Orabi · Published {new Date(article.publishedAt + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p><p className="mt-3 text-sm text-muted-foreground leading-relaxed">{article.description}</p>
                       <Link to={`/insights/${article.slug}`} className="inline-flex gap-2 items-center mt-5 text-sm text-primary">
                         Read article <ArrowUpRight size={16} />
                       </Link>

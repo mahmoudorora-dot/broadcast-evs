@@ -62,7 +62,7 @@ const Article = () => {
           <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-tight leading-[1.08]">{heading}</h1>
           {article && (
             <p className="mt-4 text-sm text-muted-foreground">
-              By Mahmoud Orabi · Published 25 December 2026 · {article.readingMinutes} min read
+              By Mahmoud Orabi · Published {new Date(article.publishedAt + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })} · {article.readingMinutes} min read
             </p>
           )}
           {article ? (
